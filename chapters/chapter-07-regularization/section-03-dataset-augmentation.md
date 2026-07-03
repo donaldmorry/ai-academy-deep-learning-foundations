@@ -1,7 +1,7 @@
 # Section 7.3: Dataset Augmentation
 
-> **Source:** *Deep Learning* - Goodfellow, Bengio & Courville, Chapter 7.4  
-> **Prerequisites:** [Section 7.1](./section-01-regularization-strategies.md); [Course 1, Chapter 10](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md)  
+> **Source:** *Deep Learning* - Goodfellow, Bengio & Courville, Chapter 7.4
+> **Prerequisites:** [Section 7.1](./section-01-regularization-strategies.md); [Course 1, Chapter 10](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md)
 > **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md) | **Math conventions:** [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md)
 
 ---
@@ -132,7 +132,7 @@ TTA is **not** training regularization - it is an inference trick that often gai
 |----------|------|---------|
 | Collect more real data | High ($$, time) | Best if distribution matches |
 | Augmentation | Low (compute only) | Good invariances, not new modes |
-| Synthetic data (GANs, diffusion) | Medium-high | Can fill rare modes ([Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md)) |
+| Synthetic data (GANs, diffusion) | Medium-high | Can fill rare modes ([Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md)) |
 
 Goodfellow's methodology ([Chapter 11](../chapter-11-practical-methodology/README.md)): plot learning curves. If validation error still decreasing with more data, real data helps. If train/val gap is large with ample data, augmentation + other regularizers are the lever.
 
@@ -222,7 +222,7 @@ Start with **mild** augmentation early in training; some practitioners increase 
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 7.4. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Zhang, H., et al. (2018). mixup: Beyond Empirical Risk Minimization. [https://arxiv.org/abs/1710.09412](https://arxiv.org/abs/1710.09412)
-- Course 1 - [Chapter 10: CNNs](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md)
+- Course 1 - [Chapter 10: CNNs](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md)
 
 ---
 

@@ -195,7 +195,7 @@ This conditional dependence structure $F \not\perp E \mid A$ is impossible in na
 - [Chapter 16](../chapter-16-structured-probabilistic-models/README.md) — full treatment of graphical models
 - [Chapter 17](../chapter-17-monte-carlo-methods/README.md) — sampling for inference
 - [Chapter 19](../chapter-19-approximate-inference/README.md) — variational methods
-- [Course 2, Chapter 13](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-13-probabilistic-reasoning/README.md) — AIMA Bayesian networks
+- [Course 2, Chapter 13](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-13-probabilistic-reasoning/README.md) — AIMA Bayesian networks
 
 ---
 

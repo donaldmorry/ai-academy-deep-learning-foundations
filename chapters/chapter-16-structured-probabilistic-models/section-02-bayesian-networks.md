@@ -175,11 +175,11 @@ $$
 
 Directed deep generative models in Course 4:
 
-- **VAEs** ([Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) - $p(z)$, $p(x \mid z)$ as BN with latent z
-- **GANs** ([Chapter 04 - GANs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - implicit generator defines directed sampling $z \to x$ without explicit $p(x)$
-- **Diffusion** ([Chapter 08 - Diffusion Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - reverse Markov chain as directed temporal BN
+- **VAEs** ([Chapter 03 - VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) - $p(z)$, $p(x \mid z)$ as BN with latent z
+- **GANs** ([Chapter 04 - GANs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - implicit generator defines directed sampling $z \to x$ without explicit $p(x)$
+- **Diffusion** ([Chapter 08 - Diffusion Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - reverse Markov chain as directed temporal BN
 
-Multimodal directed models ([Chapter 13 - Multimodal](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) condition text on image or joint latents.
+Multimodal directed models ([Chapter 13 - Multimodal](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) condition text on image or joint latents.
 
 ---
 
@@ -217,7 +217,7 @@ Multimodal directed models ([Chapter 13 - Multimodal](https://github.com/Collabo
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 16.2. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Pearl, J. (1988). *Probabilistic Reasoning in Intelligent Systems*.
-- Course 4 - [Variational Autoencoders](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)
+- Course 4 - [Variational Autoencoders](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)
 
 ---
 

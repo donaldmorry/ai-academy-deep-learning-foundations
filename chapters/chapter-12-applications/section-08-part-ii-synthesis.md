@@ -51,7 +51,7 @@ Students completing Part II can implement and debug a full supervised pipeline.
 - **Calibrated uncertainty** and probabilistic reasoning
 - **Compositional** and causal understanding
 
-Part III (Chapters 13-20) and [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) address these. Chapter 13 starts with classical **linear factor models** - the simplest generative latent-variable story.
+Part III (Chapters 13-20) and [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) address these. Chapter 13 starts with classical **linear factor models** - the simplest generative latent-variable story.
 ---
 
 ## Worked Intuition Checklist
@@ -90,7 +90,7 @@ Modern transformers and diffusion models extend these foundations rather than re
 
 ## Notation and Conventions
 
-Follow [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md) and [GLOSSARY.md](../../GLOSSARY.md) throughout Course 3. Consistent notation lets you move between Chapters 12-14 and [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) without relearning symbols.
+Follow [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md) and [GLOSSARY.md](../../GLOSSARY.md) throughout Course 3. Consistent notation lets you move between Chapters 12-14 and [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) without relearning symbols.
 ---
 
 ## Self-Check Before Moving On
@@ -157,7 +157,7 @@ When translating Goodfellow's notation into PyTorch or JAX:
 | Topic | Where it deepens |
 |-------|------------------|
 | Full Course 3 path | [Chapter 13](../chapter-13-linear-factor-models/README.md) |
-| Generative deep learning | [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) |
+| Generative deep learning | [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) |
 
 ---
 

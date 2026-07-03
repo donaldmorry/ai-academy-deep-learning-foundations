@@ -75,7 +75,7 @@ Modern transformers and diffusion models extend these foundations rather than re
 
 ## Notation and Conventions
 
-Follow [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md) and [GLOSSARY.md](../../GLOSSARY.md) throughout Course 3. Consistent notation lets you move between Chapters 12-14 and [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) without relearning symbols.
+Follow [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md) and [GLOSSARY.md](../../GLOSSARY.md) throughout Course 3. Consistent notation lets you move between Chapters 12-14 and [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) without relearning symbols.
 ---
 
 ## Self-Check Before Moving On
@@ -141,7 +141,7 @@ When translating Goodfellow's notation into PyTorch or JAX:
 
 | Topic | Where it deepens |
 |-------|------------------|
-| Anomaly / fraud | [Course 1](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-03-classification-models/section-01-classification-fundamentals.md) |
+| Anomaly / fraud | [Course 1](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-03-classification-models/section-01-classification-fundamentals.md) |
 | Representation | [Chapter 15](../chapter-15-representation-learning/README.md) |
 
 ---

@@ -8,7 +8,7 @@
 
 ## Why Linear Algebra First
 
-Goodfellow et al. open Part I with linear algebra because **every forward pass in a neural network is linear algebra** - matrix multiplies, vector additions, broadcasting - wrapped in nonlinear activations. If you've done PCA in [Course 1, Chapter 06](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md), you've already used eigenvectors without the full vocabulary. This section names the objects.
+Goodfellow et al. open Part I with linear algebra because **every forward pass in a neural network is linear algebra** - matrix multiplies, vector additions, broadcasting - wrapped in nonlinear activations. If you've done PCA in [Course 1, Chapter 06](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md), you've already used eigenvectors without the full vocabulary. This section names the objects.
 
 > **Readable form:** Scalars are single numbers; vectors are ordered lists; matrices are 2-D grids; tensors generalize to any number of axes. Deep learning lives in $\mathbb{R}^n$ and its tensor products.
 
@@ -204,7 +204,7 @@ The **representation** $H$ is a matrix - each row a learned feature vector for o
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 2.1. MIT Press. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Shilov, G. E. (1977). *Linear Algebra*. Dover.
-- [Course 1 - PCA](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md)
+- [Course 1 - PCA](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md)
 
 ---
 

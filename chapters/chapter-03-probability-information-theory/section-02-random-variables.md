@@ -177,7 +177,7 @@ P(y \mid x) = P(y) \quad \Leftrightarrow \quad P(x, y) = P(x)\, P(y)
 $$
 > **Readable form:** Independent = joint factors into separate marginals.
 
-**Conditional independence** $X \perp Y \mid Z$ means: given $Z$, $X$ and $Y$ are independent. Naive Bayes classifiers ([Course 1](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-04-text-classification/section-04-naive-bayes-for-text.md)) assume features are conditionally independent given the class label — a simplifying assumption that often works surprisingly well for text.
+**Conditional independence** $X \perp Y \mid Z$ means: given $Z$, $X$ and $Y$ are independent. Naive Bayes classifiers ([Course 1](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-04-text-classification/section-04-naive-bayes-for-text.md)) assume features are conditionally independent given the class label — a simplifying assumption that often works surprisingly well for text.
 
 ---
 
@@ -234,7 +234,7 @@ Understanding random variables makes the probabilistic reading of every loss fun
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 3.2–3.7. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - [GLOSSARY: PMF](../../GLOSSARY.md#pmf) | [PDF](../../GLOSSARY.md#pdf) | [CDF](../../GLOSSARY.md#cdf)
-- Course 2 — [Chapter 12: Quantifying Uncertainty](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-12-quantifying-uncertainty/README.md)
+- Course 2 — [Chapter 12: Quantifying Uncertainty](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-12-quantifying-uncertainty/README.md)
 
 ---
 

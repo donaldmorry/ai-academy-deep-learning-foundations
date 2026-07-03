@@ -1,8 +1,8 @@
 # Section 1.5: Increasing Accuracy and Real-World Impact
 
-> **Source:** *Deep Learning* - Goodfellow, Bengio & Courville, Chapter 1.2 (accuracy and impact)  
-> **Prerequisites:** [Section 1.4 - Dataset and Model Scale](./section-04-increasing-dataset-and-model-scale.md); [Course 1, Chapter 03 - Classification](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-03-classification-models/README.md)  
-> **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md)    
+> **Source:** *Deep Learning* - Goodfellow, Bengio & Courville, Chapter 1.2 (accuracy and impact)
+> **Prerequisites:** [Section 1.4 - Dataset and Model Scale](./section-04-increasing-dataset-and-model-scale.md); [Course 1, Chapter 03 - Classification](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-03-classification-models/README.md)
+> **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md)
 > **Math conventions:** [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md)
 
 ---
@@ -58,7 +58,7 @@ print(f"Top-1 accuracy: {top_k_accuracy(probs, labels, k=1):.2f}")
 print(f"Top-5 accuracy: {top_k_accuracy(probs, labels, k=5):.2f}")
 ```
 
-Accuracy is not the only metric - [Course 1, Chapter 03](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-03-classification-models/README.md) covers precision, recall, and ROC for imbalanced problems. Goodfellow still uses benchmark error rates to show **capability inflection points**.
+Accuracy is not the only metric - [Course 1, Chapter 03](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-03-classification-models/README.md) covers precision, recall, and ROC for imbalanced problems. Goodfellow still uses benchmark error rates to show **capability inflection points**.
 
 ### Word Error Rate (Speech)
 
@@ -92,7 +92,7 @@ Word error rate (WER) dropped on benchmarks like Switchboard and LibriSpeech - e
 
 ## Natural Language Processing - From Sparse Features to Embeddings
 
-Classical NLP used bag-of-words and n-grams ([Course 1, Chapter 04](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-04-text-classification/README.md)). Deep learning introduced **dense word embeddings** (word2vec, 2013) and contextual representations (ELMo, BERT, GPT).
+Classical NLP used bag-of-words and n-grams ([Course 1, Chapter 04](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-04-text-classification/README.md)). Deep learning introduced **dense word embeddings** (word2vec, 2013) and contextual representations (ELMo, BERT, GPT).
 
 Impact examples:
 
@@ -110,10 +110,10 @@ Deep networks power:
 
 | Application | What improved | Course link
 |-------------|---------------|-------------|
-| Object detection | YOLO, Faster R-CNN | [Course 1, Chapter 12](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-12-object-detection/README.md) |
-| Face recognition | Deep embeddings | [Course 1, Chapter 11](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-11-face-detection-recognition/README.md) |
+| Object detection | YOLO, Faster R-CNN | [Course 1, Chapter 12](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-12-object-detection/README.md) |
+| Face recognition | Deep embeddings | [Course 1, Chapter 11](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-11-face-detection-recognition/README.md) |
 | Medical imaging | Tumor segmentation | Requires careful validation |
-| Autonomous driving | Perception stacks | Hybrid with planning ([Course 2, Ch. 26](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-26-robotics/README.md)) |
+| Autonomous driving | Perception stacks | Hybrid with planning ([Course 2, Ch. 26](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-26-robotics/README.md)) |
 
 [CNN architectures](../chapter-09-convolutional-networks/README.md) inherit ImageNet-pretrained weights - **transfer learning** reduces data needs for new tasks ([Chapter 15](../chapter-15-representation-learning/README.md)).
 
@@ -121,7 +121,7 @@ Deep networks power:
 
 ## Games and Scientific Discovery
 
-**AlphaGo (2016)** - **milestone** combining deep networks with search - demonstrated superhuman Go play. Not pure end-to-end deep learning; a **hybrid** aligned with [Course 2's agent paradigm](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-02-intelligent-agents/README.md).
+**AlphaGo (2016)** - **milestone** combining deep networks with search - demonstrated superhuman Go play. Not pure end-to-end deep learning; a **hybrid** aligned with [Course 2's agent paradigm](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-02-intelligent-agents/README.md).
 
 **Protein folding (AlphaFold, 2020)** - structural biology breakthrough using deep attention architectures. Science impact beyond ad clicks.
 
@@ -136,7 +136,7 @@ Goodfellow notes economic drivers:
 1. **Performance ceiling** on perceptual tasks rose - competitive advantage for product quality.
 2. **Single stack** - one differentiable pipeline trainable with [gradient descent](../../GLOSSARY.md#gradient-descent).
 3. **Transfer learning** - pretrained models amortize cost across tasks.
-4. **Hardware ecosystem** - NVIDIA, TPUs, cloud APIs ([Course 1, Chapter 14](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-14-azure-cognitive-services/README.md)).
+4. **Hardware ecosystem** - NVIDIA, TPUs, cloud APIs ([Course 1, Chapter 14](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-14-azure-cognitive-services/README.md)).
 
 Real-world deployment adds constraints benchmarks ignore: latency, fairness, monitoring, drift ([Chapter 11](../chapter-11-practical-methodology/README.md)).
 
@@ -185,7 +185,7 @@ Goodfellow's introduction is optimistic but not naive - Part II-III equip you to
 
 ---
 
-**Previous:** [Section 1.4 - Dataset and Model Scale](./section-04-increasing-dataset-and-model-scale.md)  
+**Previous:** [Section 1.4 - Dataset and Model Scale](./section-04-increasing-dataset-and-model-scale.md)
 **Next:** [Section 1.6 - The Deep Learning Ecosystem](./section-06-the-deep-learning-ecosystem.md)
 
 

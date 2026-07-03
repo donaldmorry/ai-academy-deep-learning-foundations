@@ -1,7 +1,7 @@
 # Section 11.8: Reproducibility
 
-> **Source:** *Deep Learning* — Goodfellow, Bengio & Courville, Chapter 11 (methodology) + engineering best practices  
-> **Prerequisites:** [Section 11.7](./section-07-ablation-studies.md); [Course 1, Chapter 07](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)  
+> **Source:** *Deep Learning* — Goodfellow, Bengio & Courville, Chapter 11 (methodology) + engineering best practices
+> **Prerequisites:** [Section 11.7](./section-07-ablation-studies.md); [Course 1, Chapter 07](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)
 > **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md) | **Math conventions:** [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md)
 
 ---
@@ -247,10 +247,10 @@ Another engineer can diff metrics after replaying `f09e2a1`.
 
 ## Connections
 
-- **Operational ML:** [Course 1, Chapter 07](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md).
+- **Operational ML:** [Course 1, Chapter 07](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md).
 - **Ablation requires baselines:** [Section 11.7](./section-07-ablation-studies.md).
 - **Lab 11 report:** [lab-11.md](./section-lab-11-practical-methodology.md).
-- **Scientific methodology:** [Course 2, Chapter 01](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-01-introduction/README.md).
+- **Scientific methodology:** [Course 2, Chapter 01](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-01-introduction/README.md).
 
 ---
 
@@ -278,11 +278,11 @@ Another engineer can diff metrics after replaying `f09e2a1`.
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 11. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Pineau, J., et al. (2021). Improving Reproducibility in Machine Learning Research. [https://arxiv.org/abs/2003.12206](https://arxiv.org/abs/2003.12206)
 - Sculley, D., et al. (2015). Hidden Technical Debt in Machine Learning Systems.
-- Course 1 — [Chapter 07: Operationalizing Models](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)
+- Course 1 — [Chapter 07: Operationalizing Models](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)
 
 ---
 
-**Previous:** [Section 11.7 — Ablation Studies](./section-07-ablation-studies.md)  
+**Previous:** [Section 11.7 — Ablation Studies](./section-07-ablation-studies.md)
 **Next:** [Chapter 12 — Applications](../chapter-12-applications/README.md)
 
 

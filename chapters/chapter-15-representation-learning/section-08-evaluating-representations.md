@@ -98,7 +98,7 @@ $$
 $$
 > **Readable form:** Classify by majority vote among k closest training representations.
 
-**Recall@k** for retrieval: fraction of queries where true match in top-k by cosine similarity - relevant for multimodal embeddings ([Course 4, Chapter 13 - Multimodal Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)).
+**Recall@k** for retrieval: fraction of queries where true match in top-k by cosine similarity - relevant for multimodal embeddings ([Course 4, Chapter 13 - Multimodal Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)).
 
 ---
 
@@ -121,7 +121,7 @@ High reconstruction alone does not imply **semantic** features - identity autoen
 Targeted tests:
 
 - **Invariance probe**: measure $\|f(x) - f(T(x))\|$ under transform $T$
-- **Disentanglement metrics**: MIG, SAP (VAE latents, [Course 4 Chapter 03](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md))
+- **Disentanglement metrics**: MIG, SAP (VAE latents, [Course 4 Chapter 03](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md))
 - **Adversarial robustness** of $h$
 
 Align probes with desiderata from [Section 15.1](./section-01-what-makes-a-good-representation.md).
@@ -179,9 +179,9 @@ Use $k=20$ on validation before reporting test k-NN.
 
 Evaluation protocols transfer to generative models:
 
-- **FID / IS** for GANs and diffusion ([Chapters 04, 08](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md))
-- **Zero-shot CLIP accuracy** ([Chapter 13 - Multimodal](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md))
-- **Likelihood vs sample quality** for VAEs and EBMs ([Chapters 03, 07](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md))
+- **FID / IS** for GANs and diffusion ([Chapters 04, 08](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md))
+- **Zero-shot CLIP accuracy** ([Chapter 13 - Multimodal](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md))
+- **Likelihood vs sample quality** for VAEs and EBMs ([Chapters 03, 07](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md))
 
 Representation quality and generative quality **correlate imperfectly** - always evaluate on downstream use case.
 
@@ -221,7 +221,7 @@ Representation quality and generative quality **correlate imperfectly** - always
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 15.8. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Alain, G., & Bengio, Y. (2017). Understanding intermediate layers using linear classifier probes.
-- Course 4 - [Multimodal Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)
+- Course 4 - [Multimodal Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)
 - Lab - [Lab 15: Transfer Learning Study](./section-lab-15-representation-learning.md)
 
 ---

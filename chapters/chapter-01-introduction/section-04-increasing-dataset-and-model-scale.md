@@ -1,8 +1,8 @@
 # Section 1.4: Increasing Dataset and Model Scale
 
-> **Source:** *Deep Learning* - Goodfellow, Bengio & Courville, Chapter 1.2 (scale trends)  
-> **Prerequisites:** [Section 1.3 - Historical Trends](./section-03-historical-trends-in-deep-learning.md); [Course 1, Chapter 07 - Operationalizing Models](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)  
-> **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md)    
+> **Source:** *Deep Learning* - Goodfellow, Bengio & Courville, Chapter 1.2 (scale trends)
+> **Prerequisites:** [Section 1.3 - Historical Trends](./section-03-historical-trends-in-deep-learning.md); [Course 1, Chapter 07 - Operationalizing Models](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)
+> **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md)
 > **Math conventions:** [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md)
 
 ---
@@ -50,7 +50,7 @@ print(f"Time (CPU/BLAS): {elapsed:.3f}s")
 # On GPU via PyTorch/JAX, same operation is often 10-100x faster at this scale
 ```
 
-Cloud platforms ([Course 1, Chapter 07](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)) democratized access - you rent the freight train by the hour.
+Cloud platforms ([Course 1, Chapter 07](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)) democratized access - you rent the freight train by the hour.
 
 ---
 
@@ -185,11 +185,11 @@ These are production concerns ([Chapter 12](../chapter-12-applications/README.md
 - Deng, J., et al. (2009). ImageNet: A Large-Scale Hierarchical Image Database. [https://www.image-net.org/static_files/papers/imagenet_cvpr09.pdf](https://www.image-net.org/static_files/papers/imagenet_cvpr09.pdf)
 - Kaplan, J., et al. (2020). Scaling Laws for Neural Language Models. [https://arxiv.org/abs/2001.08361](https://arxiv.org/abs/2001.08361)
 - NVIDIA CUDA Platform. [https://developer.nvidia.com/cuda-zone](https://developer.nvidia.com/cuda-zone)
-- Course 1 - [Operationalizing Models](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)
+- Course 1 - [Operationalizing Models](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)
 
 ---
 
-**Previous:** [Section 1.3 - Historical Trends](./section-03-historical-trends-in-deep-learning.md)  
+**Previous:** [Section 1.3 - Historical Trends](./section-03-historical-trends-in-deep-learning.md)
 **Next:** [Section 1.5 - Accuracy and Impact](./section-05-increasing-accuracy-and-real-world-impact.md)
 
 ---

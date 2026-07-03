@@ -52,7 +52,7 @@ Goodfellow warns that deployed recommenders shape future data - evaluation must 
 
 ## Scale and Privacy
 
-Industrial systems shard embeddings across parameter servers ([Section 12.1](./section-01-large-scale-deep-learning.md)). Privacy regulations motivate federated learning and on-device models. Generative models can augment sparse interaction logs with synthetic user profiles - connecting to [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md).
+Industrial systems shard embeddings across parameter servers ([Section 12.1](./section-01-large-scale-deep-learning.md)). Privacy regulations motivate federated learning and on-device models. Generative models can augment sparse interaction logs with synthetic user profiles - connecting to [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md).
 ---
 
 ## Worked Intuition Checklist
@@ -91,7 +91,7 @@ Modern transformers and diffusion models extend these foundations rather than re
 
 ## Notation and Conventions
 
-Follow [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md) and [GLOSSARY.md](../../GLOSSARY.md) throughout Course 3. Consistent notation lets you move between Chapters 12-14 and [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) without relearning symbols.
+Follow [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md) and [GLOSSARY.md](../../GLOSSARY.md) throughout Course 3. Consistent notation lets you move between Chapters 12-14 and [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) without relearning symbols.
 ---
 
 ## Self-Check Before Moving On
@@ -159,7 +159,7 @@ When translating Goodfellow's notation into PyTorch or JAX:
 
 | Topic | Where it deepens |
 |-------|------------------|
-| Matrix methods | [Course 1](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/README.md) |
+| Matrix methods | [Course 1](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/README.md) |
 | Embeddings in NLP | [Section 12.4](./section-04-natural-language-processing.md) |
 
 ---

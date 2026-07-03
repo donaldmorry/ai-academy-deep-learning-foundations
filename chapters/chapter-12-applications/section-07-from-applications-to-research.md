@@ -38,7 +38,7 @@ ASR still benefits from **unsupervised pretraining** on unlabeled audio. Recomme
 
 Part III asks: can we build **probabilistic models** $p(\mathbf{x})$ or $p(\mathbf{x}, \mathbf{h})$ that explain data, generate samples, and learn useful representations without dense labels?
 
-Chapter 13 begins with **linear factor models** - PCA, factor analysis, ICA - the simplest [latent variable](../../GLOSSARY.md#latent-variable) story. Chapter 14 extends to **autoencoders**; later chapters reach VAEs and GANs in [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md).
+Chapter 13 begins with **linear factor models** - PCA, factor analysis, ICA - the simplest [latent variable](../../GLOSSARY.md#latent-variable) story. Chapter 14 extends to **autoencoders**; later chapters reach VAEs and GANs in [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md).
 ---
 
 ## Worked Intuition Checklist
@@ -77,7 +77,7 @@ Modern transformers and diffusion models extend these foundations rather than re
 
 ## Notation and Conventions
 
-Follow [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md) and [GLOSSARY.md](../../GLOSSARY.md) throughout Course 3. Consistent notation lets you move between Chapters 12-14 and [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) without relearning symbols.
+Follow [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md) and [GLOSSARY.md](../../GLOSSARY.md) throughout Course 3. Consistent notation lets you move between Chapters 12-14 and [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) without relearning symbols.
 ---
 
 ## Self-Check Before Moving On
@@ -147,8 +147,8 @@ When translating Goodfellow's notation into PyTorch or JAX:
 
 | Topic | Where it deepens |
 |-------|------------------|
-| Unsupervised learning | [Course 2](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-19-learning-from-examples/README.md) |
-| VAEs | [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md) |
+| Unsupervised learning | [Course 2](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-19-learning-from-examples/README.md) |
+| VAEs | [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md) |
 
 ---
 

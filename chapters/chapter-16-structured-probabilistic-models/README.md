@@ -3,7 +3,7 @@
 > **Source:** *Deep Learning — Goodfellow, Bengio & Courville*, Chapter 16
 > **Part:** Part III: Deep Learning Research
 > **Estimated time:** 12–14 hours
-> **Prerequisites:** [Chapter 15 — Representation Learning](../chapter-15-representation-learning/README.md); [Course 2 — Chapter 13: Probabilistic Reasoning](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-13-probabilistic-reasoning/README.md)
+> **Prerequisites:** [Chapter 15 — Representation Learning](../chapter-15-representation-learning/README.md); [Course 2 — Chapter 13: Probabilistic Reasoning](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-13-probabilistic-reasoning/README.md)
 
 ---
 
@@ -67,7 +67,7 @@ Define a small Bayesian network (≥5 nodes) for a domain of your choice. Implem
 ## Prerequisites
 
 - [Chapter 15 — Representation Learning](../chapter-15-representation-learning/README.md)
-- [Course 2 — Chapter 13: Probabilistic Reasoning](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-13-probabilistic-reasoning/README.md)
+- [Course 2 — Chapter 13: Probabilistic Reasoning](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-13-probabilistic-reasoning/README.md)
 
 ---
 

@@ -207,7 +207,7 @@ Goodfellow Section 9.7: convolution also handles **variable-size inputs** — a 
 
 ## Transposed Convolution (Upsampling)
 
-**Transposed convolution** increases spatial resolution — used in segmentation decoders and GAN generators ([Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md)). It is not the mathematical inverse of convolution, but implements learnable upsampling.
+**Transposed convolution** increases spatial resolution — used in segmentation decoders and GAN generators ([Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md)). It is not the mathematical inverse of convolution, but implements learnable upsampling.
 
 ---
 
@@ -226,7 +226,7 @@ Spacing kernel elements apart grows receptive field while preserving resolution 
 
 ## Connection to Course 1
 
-[Course 1, Chapter 10](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md) introduced `Conv2D` in Keras. This section provides the mathematical foundation: cross-correlation, output sizing, and parameter efficiency that underpin all practical CNN training.
+[Course 1, Chapter 10](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md) introduced `Conv2D` in Keras. This section provides the mathematical foundation: cross-correlation, output sizing, and parameter efficiency that underpin all practical CNN training.
 
 ---
 
@@ -273,7 +273,7 @@ $$
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 9.1. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Dumoulin, V., & Visin, F. (2016). A guide to convolution arithmetic for deep learning. *arXiv*.
-- Course 1 — [Chapter 10: CNNs](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md)
+- Course 1 — [Chapter 10: CNNs](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md)
 - [GLOSSARY.md](../../GLOSSARY.md)
 
 ---

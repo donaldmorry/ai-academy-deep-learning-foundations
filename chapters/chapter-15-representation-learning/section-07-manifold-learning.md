@@ -168,12 +168,12 @@ def latent_grid(decoder, n=15, zrange=3.0):
 
 Generative models explicitly model manifolds or densities:
 
-- **VAEs** ([Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) - smooth latent manifold with prior $p(z)$
-- **GANs** ([Chapter 04 - GANs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - implicit manifold via generator pushforward
-- **Diffusion** ([Chapter 08 - Diffusion](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - reverse SDE from noise to data manifold
-- **EBMs** ([Chapter 07 - Energy-Based Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)) - low energy on manifold, high off-manifold
+- **VAEs** ([Chapter 03 - VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) - smooth latent manifold with prior $p(z)$
+- **GANs** ([Chapter 04 - GANs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - implicit manifold via generator pushforward
+- **Diffusion** ([Chapter 08 - Diffusion](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - reverse SDE from noise to data manifold
+- **EBMs** ([Chapter 07 - Energy-Based Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)) - low energy on manifold, high off-manifold
 
-Multimodal models ([Chapter 13 - Multimodal](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) align image and text manifolds in shared embedding space.
+Multimodal models ([Chapter 13 - Multimodal](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) align image and text manifolds in shared embedding space.
 
 ---
 
@@ -212,7 +212,7 @@ Multimodal models ([Chapter 13 - Multimodal](https://github.com/Collaborative-ai
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 15.7. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Tenenbaum, J. B., et al. (2000). A global geometric framework for nonlinear dimensionality reduction (Isomap).
 - van der Maaten, L., & Hinton, G. (2008). Visualizing data using t-SNE.
-- Course 4 - [Diffusion Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)
+- Course 4 - [Diffusion Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)
 
 ---
 

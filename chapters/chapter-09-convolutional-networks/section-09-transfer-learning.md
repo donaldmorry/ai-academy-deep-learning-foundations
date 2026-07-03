@@ -80,7 +80,7 @@ def build_transfer_model(num_classes, freeze_backbone=True):
 # Fine-tuning: unfreeze layer4 with smaller LR in optimizer param groups
 ```
 
-[Course 1, Chapter 10](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md) covers operational CNN training; this section explains **why** transfer works.
+[Course 1, Chapter 10](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md) covers operational CNN training; this section explains **why** transfer works.
 
 ---
 
@@ -92,7 +92,7 @@ def build_transfer_model(num_classes, freeze_backbone=True):
 | Segmentation | Encoder from ImageNet + decoder (U-Net, DeepLab) |
 | NLP | BERT/GPT weights - same principle, different modality |
 
-Generative models ([Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md)) also use pretrained encoders in GANs and diffusion U-Nets.
+Generative models ([Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md)) also use pretrained encoders in GANs and diffusion U-Nets.
 
 ---
 
@@ -224,7 +224,7 @@ print(f"Linear probe accuracy: {(preds == labels).mean():.2%}")
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, §9.14. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Yosinski, J., et al. (2014). How transferable are features in deep neural networks? [https://arxiv.org/abs/1411.1792](https://arxiv.org/abs/1411.1792)
-- Course 1 - [CNNs](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md)
+- Course 1 - [CNNs](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md)
 
 ---
 

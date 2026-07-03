@@ -153,9 +153,9 @@ Goodfellow also covers **model compression** (Buciluă et al., 2006): train a la
 
 ## Connection to Generative Models
 
-Training large **diffusion models** and **multimodal systems** in [Course 4, Chapter 08](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md) and [Chapter 13](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md) routinely uses multi-GPU data parallelism and sometimes model parallelism. Stable Diffusion's U-Net and CLIP text encoder were trained at scales impossible on one consumer GPU.
+Training large **diffusion models** and **multimodal systems** in [Course 4, Chapter 08](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md) and [Chapter 13](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md) routinely uses multi-GPU data parallelism and sometimes model parallelism. Stable Diffusion's U-Net and CLIP text encoder were trained at scales impossible on one consumer GPU.
 
-Generative models also demand **enormous datasets** (LAION, WebText). The data pipeline engineering from this section - sharding, deduplication, filtering - is as critical as the architecture. [Course 4, Chapter 01](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) frames why generative training at scale differs from discriminative fine-tuning.
+Generative models also demand **enormous datasets** (LAION, WebText). The data pipeline engineering from this section - sharding, deduplication, filtering - is as critical as the architecture. [Course 4, Chapter 01](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) frames why generative training at scale differs from discriminative fine-tuning.
 
 ---
 
@@ -249,8 +249,8 @@ This preview connects application-scale training to the generative frontier: GPT
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 12.1. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Goyal, P., et al. (2017). Accurate, Large Minibatch SGD. [https://arxiv.org/abs/1706.02677](https://arxiv.org/abs/1706.02677)
-- Course 4 - [Diffusion Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)
-- Course 4 - [Multimodal Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)
+- Course 4 - [Diffusion Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)
+- Course 4 - [Multimodal Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)
 
 ---
 

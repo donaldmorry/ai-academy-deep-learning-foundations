@@ -158,11 +158,11 @@ Hinton et al. (2006) showed layer-wise unsupervised pretraining on MNIST enabled
 
 Generative pretraining overlaps Course 4:
 
-- **VAE / GAN pretrain** ([Chapters 03-04](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) - learn data manifold then classify
-- **Diffusion pretraining** ([Chapter 08](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - representation in U-Net encoder for downstream
-- **CLIP** ([Chapter 13 - Multimodal](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) - image-text contrastive pretraining at scale
+- **VAE / GAN pretrain** ([Chapters 03-04](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) - learn data manifold then classify
+- **Diffusion pretraining** ([Chapter 08](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - representation in U-Net encoder for downstream
+- **CLIP** ([Chapter 13 - Multimodal](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) - image-text contrastive pretraining at scale
 
-Energy-based models ([Chapter 07](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)) pretrain unnormalized density for later fine-tuning.
+Energy-based models ([Chapter 07](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)) pretrain unnormalized density for later fine-tuning.
 
 ---
 
@@ -216,7 +216,7 @@ Document $\alpha$ (label fraction) and compute budget in every comparison table 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 15.4. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Hinton, G. E., & Salakhutdinov, R. R. (2006). Reducing the dimensionality of data with neural networks.
 - Chen, T., et al. (2020). A simple framework for contrastive learning of visual representations (SimCLR).
-- Course 4 - [Multimodal Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)
+- Course 4 - [Multimodal Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)
 
 ---
 

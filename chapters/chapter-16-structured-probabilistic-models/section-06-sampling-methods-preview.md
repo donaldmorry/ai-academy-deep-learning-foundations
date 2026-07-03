@@ -34,7 +34,7 @@ x^{(s)} \sim \prod_i p(x_i \mid \mathrm{Pa}(x_i))
 $$
 > **Readable form:** Draw each variable from its conditional given already-sampled parents - one pass generates exact joint sample.
 
-Works when **conditionals are tractable** - neural autoregressive models (PixelCNN) sample sequentially; VAEs sample $z$ then $x \mid z$ ([Course 4, Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)).
+Works when **conditionals are tractable** - neural autoregressive models (PixelCNN) sample sequentially; VAEs sample $z$ then $x \mid z$ ([Course 4, Chapter 03 - VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)).
 
 ```python
 import numpy as np
@@ -90,7 +90,7 @@ $$
 | Variational | Parametric q | Biased | One forward pass if amortized |
 | Ancestral | i.i.d. if factorized | Exact | One pass per sample |
 
-VAEs choose variational; EBMs and diffusion often use MCMC or learned reverse process ([Course 4, Chapters 07-08](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)).
+VAEs choose variational; EBMs and diffusion often use MCMC or learned reverse process ([Course 4, Chapters 07-08](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)).
 
 ---
 
@@ -165,10 +165,10 @@ Compare to **ancestral** on BN when energy factorizes as directed generative mod
 
 ## Deep Learning Sampling Connections
 
-- **GAN generator** - single-step sample $z \to x$ ([Chapter 04 - GANs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md))
-- **VAE** - $z \sim p(z)$, decode ([Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md))
-- **Diffusion** - iterative reverse SDE, many steps ([Chapter 08 - Diffusion Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md))
-- **Langevin dynamics in EBMs** - MCMC from $\nabla_x \log p(x)$ ([Chapter 07 - EBMs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md))
+- **GAN generator** - single-step sample $z \to x$ ([Chapter 04 - GANs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md))
+- **VAE** - $z \sim p(z)$, decode ([Chapter 03 - VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md))
+- **Diffusion** - iterative reverse SDE, many steps ([Chapter 08 - Diffusion Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md))
+- **Langevin dynamics in EBMs** - MCMC from $\nabla_x \log p(x)$ ([Chapter 07 - EBMs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md))
 
 ---
 
@@ -211,7 +211,7 @@ When you report a Monte Carlo estimate, include the number of raw samples, burn-
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 16.6. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Course 3 - [Chapter 17 - Monte Carlo Methods](../chapter-17-monte-carlo-methods/README.md)
-- Course 4 - [Diffusion Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)
+- Course 4 - [Diffusion Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)
 
 ---
 

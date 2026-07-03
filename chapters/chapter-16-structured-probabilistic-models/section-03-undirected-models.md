@@ -38,7 +38,7 @@ p(x) = \frac{\exp(-E(x))}{Z}, \quad E(x) = -\sum_C \log \psi_C(x_C)
 $$
 > **Readable form:** Log-potential sums define energy; Boltzmann distribution prefers low energy states.
 
-See [Course 4, Chapter 07 - Energy-Based Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md) for deep EBM training.
+See [Course 4, Chapter 07 - Energy-Based Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md) for deep EBM training.
 
 ---
 
@@ -155,7 +155,7 @@ Computing $Z$ sums exponentially many states - **intractable** for large MRFs. T
 - **Score matching / noise contrastive estimation** - avoid Z
 - **Variational bounds** - approximate $\log Z$
 
-Deep EBMs and RBMs inherit this ([Course 4, Chapter 07 - EBMs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)).
+Deep EBMs and RBMs inherit this ([Course 4, Chapter 07 - EBMs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)).
 
 ---
 
@@ -164,11 +164,11 @@ Deep EBMs and RBMs inherit this ([Course 4, Chapter 07 - EBMs](https://github.co
 Undirected models dominate certain generative paradigms:
 
 - **RBMs and deep Boltzmann machines** - foundation for early deep learning ([Section 16.7](./section-07-deep-learning-as-graphical-models.md))
-- **EBMs** ([Chapter 07 - Energy-Based Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)) - define $p(x) \propto \exp(-E_\theta(x))$
-- **GANs** ([Chapter 04 - GANs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - avoid Z via adversarial training of implicit sampler
-- **Diffusion** ([Chapter 08 - Diffusion Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - sequence of conditioned Gaussians (directed) but score learning connects to energy gradients
+- **EBMs** ([Chapter 07 - Energy-Based Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)) - define $p(x) \propto \exp(-E_\theta(x))$
+- **GANs** ([Chapter 04 - GANs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - avoid Z via adversarial training of implicit sampler
+- **Diffusion** ([Chapter 08 - Diffusion Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - sequence of conditioned Gaussians (directed) but score learning connects to energy gradients
 
-Multimodal contrastive models ([Chapter 13 - Multimodal](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) use symmetric similarity - undirected spirit.
+Multimodal contrastive models ([Chapter 13 - Multimodal](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) use symmetric similarity - undirected spirit.
 
 ---
 
@@ -210,7 +210,7 @@ For a three-variable MRF, write one potential for each edge and one energy for t
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 16.3. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Hinton, G. E. (2012). A practical guide to training restricted Boltzmann machines.
-- Course 4 - [Energy-Based Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)
+- Course 4 - [Energy-Based Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)
 
 ---
 

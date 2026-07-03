@@ -162,12 +162,12 @@ Structured models make CI **explicit** for interpretability and efficient infere
 
 Conditional independence structures generative architectures:
 
-- **VAE** ([Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) - $x_i \perp x_j \mid z$ for i.i.d. decoder given z
-- **GAN generator** ([Chapter 04 - GANs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - components of $x$ correlated through shared z (not independent)
-- **Diffusion** ([Chapter 08 - Diffusion Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - Markov property $x_t \perp x_{<t-1} \mid x_{t-1}$
-- **Multimodal** ([Chapter 13 - Multimodal](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) - image and text independent given shared embedding
+- **VAE** ([Chapter 03 - VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) - $x_i \perp x_j \mid z$ for i.i.d. decoder given z
+- **GAN generator** ([Chapter 04 - GANs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - components of $x$ correlated through shared z (not independent)
+- **Diffusion** ([Chapter 08 - Diffusion Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - Markov property $x_t \perp x_{<t-1} \mid x_{t-1}$
+- **Multimodal** ([Chapter 13 - Multimodal](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) - image and text independent given shared embedding
 
-EBMs ([Chapter 07 - EBMs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)) encode soft dependencies without directed CI factorization.
+EBMs ([Chapter 07 - EBMs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)) encode soft dependencies without directed CI factorization.
 
 ---
 
@@ -219,7 +219,7 @@ Memorize collider **explaining away** - the most common inference bug in applied
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 16.4. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Pearl, J. (1988). *Probabilistic Reasoning in Intelligent Systems* - d-separation.
-- Course 4 - [Diffusion Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)
+- Course 4 - [Diffusion Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)
 
 ---
 

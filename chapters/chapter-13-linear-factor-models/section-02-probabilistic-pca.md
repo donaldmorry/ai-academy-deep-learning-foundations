@@ -39,14 +39,14 @@ Parameters $W$, $\mathbf{b}$, $\sigma^2$ learned by [maximum likelihood estimati
 - **E-step:** compute $\mathbb{E}[\mathbf{h} \mid \mathbf{x}]$, $\mathbb{E}[\mathbf{h}\mathbf{h}^\top \mid \mathbf{x}]$
 - **M-step:** update $W$, $\sigma^2$ to maximize expected complete-data log-likelihood
 
-EM for factor models connects to [Course 2](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-13-probabilistic-reasoning/README.md) latent-variable learning.
+EM for factor models connects to [Course 2](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-13-probabilistic-reasoning/README.md) latent-variable learning.
 ---
 
 ## Sharpness as σ → 0
 
 Goodfellow warns: as $\sigma \to 0$, density becomes sharp around a hyperplane - may assign low likelihood to off-manifold data. Probabilistic PCA balances reconstruction (low $\sigma$) vs modeling noise (higher $\sigma$).
 
-**Choosing $d$:** cross-validation on held-out log-likelihood or reconstruction error - same spirit as choosing PCA components in [Course 1](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/section-04-choosing-the-number-of-components.md).
+**Choosing $d$:** cross-validation on held-out log-likelihood or reconstruction error - same spirit as choosing PCA components in [Course 1](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/section-04-choosing-the-number-of-components.md).
 ---
 
 ## Bridge to Autoencoders
@@ -90,7 +90,7 @@ Modern transformers and diffusion models extend these foundations rather than re
 
 ## Notation and Conventions
 
-Follow [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md) and [GLOSSARY.md](../../GLOSSARY.md) throughout Course 3. Consistent notation lets you move between Chapters 12-14 and [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) without relearning symbols.
+Follow [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md) and [GLOSSARY.md](../../GLOSSARY.md) throughout Course 3. Consistent notation lets you move between Chapters 12-14 and [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) without relearning symbols.
 ---
 
 ## Self-Check Before Moving On
@@ -160,8 +160,8 @@ When translating Goodfellow's notation into PyTorch or JAX:
 
 | Topic | Where it deepens |
 |-------|------------------|
-| PCA theory | [Course 1](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/section-02-pca-theory-covariance-eigenvectors-and-principal-components.md) |
-| EM algorithm | [Course 2](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-13-probabilistic-reasoning/README.md) |
+| PCA theory | [Course 1](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/section-02-pca-theory-covariance-eigenvectors-and-principal-components.md) |
+| EM algorithm | [Course 2](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-13-probabilistic-reasoning/README.md) |
 
 ---
 

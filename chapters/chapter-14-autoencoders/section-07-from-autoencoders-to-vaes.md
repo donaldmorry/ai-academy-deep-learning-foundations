@@ -37,7 +37,7 @@ Reparameterization trick enables [backpropagation](../../GLOSSARY.md#backpropaga
 | Code space holes | Problematic | Regularized by KL |
 | Probabilistic density | No | Approximate p(x) |
 
-Full treatment: [Course 4, Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md).
+Full treatment: [Course 4, Chapter 03 - VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md).
 ---
 
 ## Bridge from Chapter 13-14
@@ -81,7 +81,7 @@ Modern transformers and diffusion models extend these foundations rather than re
 
 ## Notation and Conventions
 
-Follow [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md) and [GLOSSARY.md](../../GLOSSARY.md) throughout Course 3. Consistent notation lets you move between Chapters 12-14 and [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) without relearning symbols.
+Follow [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md) and [GLOSSARY.md](../../GLOSSARY.md) throughout Course 3. Consistent notation lets you move between Chapters 12-14 and [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) without relearning symbols.
 ---
 
 ## Self-Check Before Moving On
@@ -153,7 +153,7 @@ When translating Goodfellow's notation into PyTorch or JAX:
 
 | Topic | Where it deepens |
 |-------|------------------|
-| VAE course | [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md) |
+| VAE course | [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md) |
 | Stochastic encoders | [Section 14.2](./section-02-regularized-autoencoders.md) |
 
 ---
@@ -181,7 +181,7 @@ When translating Goodfellow's notation into PyTorch or JAX:
 ## References
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Ch.14.4, 20.10. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
-- [Course 4 VAE](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)
+- [Course 4 VAE](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)
 
 ---
 

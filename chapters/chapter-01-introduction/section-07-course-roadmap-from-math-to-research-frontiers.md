@@ -19,7 +19,7 @@ Part III - Research Frontiers           (Ch. 13-20) → Chapters 13-20
 
 Analogy: Part I is learning to read sheet music; Part II is performing standard repertoire; Part III is composing and improvising at the frontier.
 
-This section maps **every chapter** in Course 3, connects it to Goodfellow chapters, and shows how [Course 1](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/README.md), [Course 2](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/README.md), and [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md) fit the journey.
+This section maps **every chapter** in Course 3, connects it to Goodfellow chapters, and shows how [Course 1](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/README.md), [Course 2](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/README.md), and [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md) fit the journey.
 
 
 ---
@@ -39,8 +39,8 @@ You cannot derive [backpropagation](../../GLOSSARY.md#backpropagation) without c
 
 Cross-links:
 
-- [Course 2, Appendix A - Mathematical Background](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-a-mathematical-background/README.md)
-- [Course 1, Chapter 06 - PCA](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md) (SVD preview)
+- [Course 2, Appendix A - Mathematical Background](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-a-mathematical-background/README.md)
+- [Course 1, Chapter 06 - PCA](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md) (SVD preview)
 
 ```python
 import numpy as np
@@ -66,12 +66,12 @@ Where theory becomes **architectures you implement**.
 
 | Chapter | Goodfellow Ch. | Core topics | Course 1 bridge
 |--------|----------------|-------------|-----------------|
-| [06 - Feedforward Networks](../chapter-06-deep-feedforward-networks/README.md) | 6 | XOR, universal approximation, **backprop** | [Chapter 09 - Neural Networks](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-09-neural-networks/README.md) |
-| [07 - Regularization](../chapter-07-regularization/README.md) | 7 | Dropout, weight decay, data aug | Overfitting from [Chapter 01 ML](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/section-01-what-is-machine-learning.md) |
-| [08 - Optimization](../chapter-08-optimization/README.md) | 8 | SGD, momentum, Adam | Training loops in [Chapter 08 DL](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-08-deep-learning/README.md) |
-| [09 - CNNs](../chapter-09-convolutional-networks/README.md) | 9 | Convolution, pooling, ResNet | [Chapter 10 - CNNs](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md) |
-| [10 - Sequence Modeling](../chapter-10-sequence-modeling/README.md) | 10 | RNN, LSTM, seq2seq | [Chapter 13 NLP preview](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-13-natural-language-processing/README.md) |
-| [11 - Methodology](../chapter-11-practical-methodology/README.md) | 11 | Debugging, baselines, HP search | [Chapter 07 Ops](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md) |
+| [06 - Feedforward Networks](../chapter-06-deep-feedforward-networks/README.md) | 6 | XOR, universal approximation, **backprop** | [Chapter 09 - Neural Networks](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-09-neural-networks/README.md) |
+| [07 - Regularization](../chapter-07-regularization/README.md) | 7 | Dropout, weight decay, data aug | Overfitting from [Chapter 01 ML](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/section-01-what-is-machine-learning.md) |
+| [08 - Optimization](../chapter-08-optimization/README.md) | 8 | SGD, momentum, Adam | Training loops in [Chapter 08 DL](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-08-deep-learning/README.md) |
+| [09 - CNNs](../chapter-09-convolutional-networks/README.md) | 9 | Convolution, pooling, ResNet | [Chapter 10 - CNNs](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md) |
+| [10 - Sequence Modeling](../chapter-10-sequence-modeling/README.md) | 10 | RNN, LSTM, seq2seq | [Chapter 13 NLP preview](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-13-natural-language-processing/README.md) |
+| [11 - Methodology](../chapter-11-practical-methodology/README.md) | 11 | Debugging, baselines, HP search | [Chapter 07 Ops](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md) |
 | [12 - Applications](../chapter-12-applications/README.md) | 12 | Large-scale DL, speech, vision, NLP | Capstone deployment skills |
 
 **Chapter 06** is the **milestone** where [neural networks](../../GLOSSARY.md#neural-network) stop being black boxes - you derive gradients layer by layer. Expect the chain rule to become your close colleague.
@@ -87,13 +87,13 @@ Goodfellow's Part III covers **unsupervised learning**, **generative models**, a
 | Chapter | Goodfellow Ch. | Topics | Leads to
 |--------|----------------|--------|----------|
 | [13 - Linear Factor Models](../chapter-13-linear-factor-models/README.md) | 13 | PCA, ICA, sparse coding | Latent variables |
-| [14 - Autoencoders](../chapter-14-autoencoders/README.md) | 14 | Denoising, contractive AE | [Course 4, VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md) |
+| [14 - Autoencoders](../chapter-14-autoencoders/README.md) | 14 | Denoising, contractive AE | [Course 4, VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md) |
 | [15 - Representation Learning](../chapter-15-representation-learning/README.md) | 15 | Transfer, distributed reps | Foundation models |
-| [16 - Structured Probabilistic Models](../chapter-16-structured-probabilistic-models/README.md) | 16 | Graphical models | [Course 2, Ch. 13-14](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-13-probabilistic-reasoning/README.md) |
-| [17 - Monte Carlo Methods](../chapter-17-monte-carlo-methods/README.md) | 17 | MCMC, importance sampling | [Course 2, Ch. 12](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-12-quantifying-uncertainty/README.md) |
+| [16 - Structured Probabilistic Models](../chapter-16-structured-probabilistic-models/README.md) | 16 | Graphical models | [Course 2, Ch. 13-14](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-13-probabilistic-reasoning/README.md) |
+| [17 - Monte Carlo Methods](../chapter-17-monte-carlo-methods/README.md) | 17 | MCMC, importance sampling | [Course 2, Ch. 12](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-12-quantifying-uncertainty/README.md) |
 | [18 - Partition Function](../chapter-18-partition-function/README.md) | 18 | Intractable normalization | Energy-based models |
-| [19 - Approximate Inference](../chapter-19-approximate-inference/README.md) | 19 | Variational inference, EM | [Course 4, VAE training](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md) |
-| [20 - Deep Generative Models](../chapter-20-deep-generative-models/README.md) | 20 | GANs, DBNs, evaluation | [Course 4 full curriculum](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md) |
+| [19 - Approximate Inference](../chapter-19-approximate-inference/README.md) | 19 | Variational inference, EM | [Course 4, VAE training](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md) |
+| [20 - Deep Generative Models](../chapter-20-deep-generative-models/README.md) | 20 | GANs, DBNs, evaluation | [Course 4 full curriculum](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md) |
 
 > **Readable form:** Part III asks "how do we model and sample the data distribution itself?" - not only classify labels. That's the road to diffusion models and GPT-style generation.
 
@@ -118,7 +118,7 @@ Goodfellow's Part III covers **unsupervised learning**, **generative models**, a
 
 1. Do **not** skip 02-08 - VAEs and diffusion need variational inference
 2. Priority: 03, 05, 06, 14, 19, 20
-3. Parallel: [Course 4 Chapters 01-08](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md)
+3. Parallel: [Course 4 Chapters 01-08](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md)
 
 ```
 Week 1-2:   Chapter 01 (here) + Chapter 02
@@ -184,7 +184,7 @@ When stuck, ask:
 
 1. Goodfellow Part I = Chapters 02-05 (math); Part II = 06-12 (practice); Part III = 13-20 (research).
 2. **Chapter 06** (backprop) and **Chapter 09** (CNNs) are central **milestones** for most learners.
-3. Part III is prerequisite infrastructure for [Course 4 generative modeling](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md).
+3. Part III is prerequisite infrastructure for [Course 4 generative modeling](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md).
 4. Choose a study path matching practitioner vs research vs generative focus.
 5. Chapter 01 complete - begin [Linear Algebra](../chapter-02-linear-algebra/README.md).
 
@@ -194,7 +194,7 @@ When stuck, ask:
 
 1. Which Part III chapter aligns with your current job or research interest?
 2. What Course 1 project would you redo after Chapter 08 with proper optimization?
-3. Where does [Course 2's deep learning chapter](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-21-deep-learning/README.md) overlap vs stay high-level?
+3. Where does [Course 2's deep learning chapter](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-21-deep-learning/README.md) overlap vs stay high-level?
 
 ---
 
@@ -202,9 +202,9 @@ When stuck, ask:
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 1 - Book organization. [https://www.deeplearningbook.org/contents/intro.html](https://www.deeplearningbook.org/contents/intro.html)
 - Course 3 - [Full syllabus](../../README.md)
-- Course 4 - [Generative Deep Learning](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md)
-- Course 1 - [Applied ML & AI](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/README.md)
-- Course 2 - [AI: A Modern Approach](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/README.md)
+- Course 4 - [Generative Deep Learning](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md)
+- Course 1 - [Applied ML & AI](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/README.md)
+- Course 2 - [AI: A Modern Approach](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/README.md)
 - Bengio, Y., et al. (2013). Representation Learning: A Review and New Perspectives. [https://arxiv.org/abs/1206.5538](https://arxiv.org/abs/1206.5538)
 
 ---

@@ -77,7 +77,7 @@ At a constrained minimum, the feasible set's boundary is tangent to a level set 
 
 The SVM primal minimizes $\|\mathbf{w}\|^2$ subject to margin constraints $y_i(\mathbf{w}^\top \mathbf{x}_i + b) \geq 1$. The Lagrangian dual yields a quadratic program solved via KKT — only **support vectors** (active constraints) matter.
 
-Connection to Course 1 [SVM chapters](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-05-support-vector-machines/README.md) and hinge loss as a relaxed constraint.
+Connection to Course 1 [SVM chapters](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-05-support-vector-machines/README.md) and hinge loss as a relaxed constraint.
 
 ---
 
@@ -225,7 +225,7 @@ Power iteration approximates $\sigma_{\max}$ without full SVD — applied after 
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 4.4. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Boyd, S., & Vandenberghe, L. (2004). *Convex Optimization*. Cambridge.
-- Course 1 — [Chapter 05: Support Vector Machines](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-05-support-vector-machines/README.md)
+- Course 1 — [Chapter 05: Support Vector Machines](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-05-support-vector-machines/README.md)
 
 ---
 

@@ -3,7 +3,7 @@
 > **Source:** *Deep Learning — Goodfellow, Bengio & Courville*, Chapter 9
 > **Part:** Part II: Deep Networks — Modern Practice
 > **Estimated time:** 12–14 hours
-> **Prerequisites:** [Chapter 08 — Optimization](../chapter-08-optimization/README.md); [Course 1 — Chapter 10: CNNs](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md)
+> **Prerequisites:** [Chapter 08 — Optimization](../chapter-08-optimization/README.md); [Course 1 — Chapter 10: CNNs](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md)
 
 ---
 
@@ -66,7 +66,7 @@ Build a VGG-style and a ResNet-style CNN in PyTorch. Achieve >85% CIFAR-10 test 
 ## Prerequisites
 
 - [Chapter 08 — Optimization](../chapter-08-optimization/README.md)
-- [Course 1 — Chapter 10: CNNs](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md)
+- [Course 1 — Chapter 10: CNNs](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md)
 
 ---
 

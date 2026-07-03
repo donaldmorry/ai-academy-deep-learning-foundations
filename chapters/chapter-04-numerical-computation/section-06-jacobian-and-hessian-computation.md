@@ -105,7 +105,7 @@ print(f"H @ v = {result.detach().numpy()}")  # [1, 3]
 
 ## Jacobian in Normalizing Flows
 
-Generative **normalizing flows** ([Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md)) transform samples via invertible $\mathbf{f}$. Change of variables requires log-determinant of Jacobian:
+Generative **normalizing flows** ([Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md)) transform samples via invertible $\mathbf{f}$. Change of variables requires log-determinant of Jacobian:
 
 $$
 \log p(\mathbf{x}) = \log p(\mathbf{z}) + \log\left|\det\frac{\partial \mathbf{f}}{\partial \mathbf{z}}\right|

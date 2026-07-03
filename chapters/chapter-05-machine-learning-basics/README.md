@@ -3,7 +3,7 @@
 > **Source:** *Deep Learning — Goodfellow, Bengio & Courville*, Chapter 5
 > **Part:** Part I: Applied Math and Machine Learning Basics
 > **Estimated time:** 12–14 hours
-> **Prerequisites:** [Chapter 04 — Numerical Computation](../chapter-04-numerical-computation/README.md); [Course 1 — Chapter 03: Classification Models](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-03-classification-models/README.md)
+> **Prerequisites:** [Chapter 04 — Numerical Computation](../chapter-04-numerical-computation/README.md); [Course 1 — Chapter 03: Classification Models](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-03-classification-models/README.md)
 
 ---
 
@@ -68,7 +68,7 @@ On a polynomial regression task, plot train/test error vs model degree to demons
 ## Prerequisites
 
 - [Chapter 04 — Numerical Computation](../chapter-04-numerical-computation/README.md)
-- [Course 1 — Chapter 03: Classification Models](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-03-classification-models/README.md)
+- [Course 1 — Chapter 03: Classification Models](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-03-classification-models/README.md)
 
 ---
 

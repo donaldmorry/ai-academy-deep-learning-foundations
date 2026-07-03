@@ -3,7 +3,7 @@
 > **Source:** *Deep Learning — Goodfellow, Bengio & Courville*, Chapter 1
 > **Part:** Part I: Applied Math and Machine Learning Basics
 > **Estimated time:** 8–10 hours
-> **Prerequisites:** [Course 1 — Applied ML & AI for Engineers](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/README.md); [Course 2 — AI: A Modern Approach](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/README.md)
+> **Prerequisites:** [Course 1 — Applied ML & AI for Engineers](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/README.md); [Course 2 — AI: A Modern Approach](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/README.md)
 
 ---
 
@@ -61,8 +61,8 @@ Write a structured survey (1,500 words) comparing three landmark systems (e.g., 
 
 ## Prerequisites
 
-- [Course 1 — Applied ML & AI for Engineers](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/README.md)
-- [Course 2 — AI: A Modern Approach](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/README.md)
+- [Course 1 — Applied ML & AI for Engineers](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/README.md)
+- [Course 2 — AI: A Modern Approach](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/README.md)
 
 ---
 

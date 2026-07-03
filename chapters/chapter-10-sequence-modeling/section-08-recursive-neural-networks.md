@@ -202,8 +202,8 @@ Recursive nets remain instructive for **structured prediction** and understandin
 | Recurrent chains | [Section 10.1](./section-01-unfolding-computational-graphs.md) |
 | Long-term dependencies | [Section 10.2](./section-02-vanishing-and-exploding-gradients.md) |
 | Encoder-decoder (flat seq) | [Section 10.6](./section-06-encoder-decoder-sequence-models.md) |
-| Constituency / parsing | [Course 2, NLP chapters](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/README.md) |
-| Compositionality in embeddings | [Course 1, Chapter 13](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-13-natural-language-processing/README.md) |
+| Constituency / parsing | [Course 2, NLP chapters](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/README.md) |
+| Compositionality in embeddings | [Course 1, Chapter 13](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-13-natural-language-processing/README.md) |
 
 ---
 

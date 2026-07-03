@@ -1,8 +1,8 @@
 # Section 1.6: The Deep Learning Ecosystem
 
-> **Source:** *Deep Learning* - Goodfellow, Bengio & Courville, Chapter 1 (practice and community context)  
-> **Prerequisites:** [Section 1.5 - Accuracy and Impact](./section-05-increasing-accuracy-and-real-world-impact.md); [Course 1, Chapter 07 - Operationalizing Models](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)  
-> **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md)    
+> **Source:** *Deep Learning* - Goodfellow, Bengio & Courville, Chapter 1 (practice and community context)
+> **Prerequisites:** [Section 1.5 - Accuracy and Impact](./section-05-increasing-accuracy-and-real-world-impact.md); [Course 1, Chapter 07 - Operationalizing Models](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)
+> **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md)
 > **Math conventions:** [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md)
 
 ---
@@ -13,7 +13,7 @@ Goodfellow's textbook gives theory; the **ecosystem** gives velocity - framework
 
 Analogy: the book is the anatomy textbook; the ecosystem is the hospital where surgeons actually operate - instruments, protocols, peer review, and malpractice sections included.
 
-If [Course 1](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/README.md) taught you to train models in Azure ML or scikit-learn, this section maps the **research-to-production pipeline** that surrounds Goodfellow's mathematics.
+If [Course 1](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/README.md) taught you to train models in Azure ML or scikit-learn, this section maps the **research-to-production pipeline** that surrounds Goodfellow's mathematics.
 
 
 ---
@@ -87,7 +87,7 @@ The ecosystem shifted from "train from scratch" to **fine-tune a foundation mode
 - **Hugging Face Hub** - BERT, GPT, Stable Diffusion checkpoints
 - **OpenAI / Meta / Google APIs** - hosted inference
 
-This democratizes access but introduces dependencies: licensing, bias in pretraining data, version pinning for reproducibility ([Course 1, Chapter 07](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)).
+This democratizes access but introduces dependencies: licensing, bias in pretraining data, version pinning for reproducibility ([Course 1, Chapter 07](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)).
 
 > **Readable form:** Pretrained models are interns who already speak the language - you teach them your company's dialect instead of raising them from infancy.
 
@@ -138,7 +138,7 @@ Beyond this course:
 | [fast.ai](https://www.fast.ai/) | Top-down practical courses |
 | [CS231n / CS224n](http://cs231n.stanford.edu/) | Stanford vision / NLP classes |
 
-Cross-link: [Course 2, Chapter 21](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-21-deep-learning/README.md) situates neural networks in the broader AI curriculum; Course 3 is the deep dive companion.
+Cross-link: [Course 2, Chapter 21](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-21-deep-learning/README.md) situates neural networks in the broader AI curriculum; Course 3 is the deep dive companion.
 
 ---
 
@@ -162,7 +162,7 @@ Understanding the ecosystem helps you **navigate hype**: not every arXiv paper b
 
 ## Ethics, Licensing, and Governance
 
-The ecosystem also includes **model cards**, **datasheets for datasets**, and policy debates ([Course 2, Chapter 27](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-27-philosophy-ethics-safety/README.md)). Deep learning impact ([Section 1.5](./section-05-increasing-accuracy-and-real-world-impact.md)) carries responsibility: biased training data propagates through [representation learning](../../GLOSSARY.md#representation-learning) into embeddings and decisions.
+The ecosystem also includes **model cards**, **datasheets for datasets**, and policy debates ([Course 2, Chapter 27](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-27-philosophy-ethics-safety/README.md)). Deep learning impact ([Section 1.5](./section-05-increasing-accuracy-and-real-world-impact.md)) carries responsibility: biased training data propagates through [representation learning](../../GLOSSARY.md#representation-learning) into embeddings and decisions.
 
 ---
 
@@ -191,11 +191,11 @@ The ecosystem also includes **model cards**, **datasheets for datasets**, and po
 - Abadi, M., et al. (2016). TensorFlow: A System for Large-Scale Machine Learning. [https://www.usenix.org/system/files/conference/osdi16/osdi16-abadi.pdf](https://www.usenix.org/system/files/conference/osdi16/osdi16-abadi.pdf)
 - Papers With Code. [https://paperswithcode.com/](https://paperswithcode.com/)
 - Hugging Face Model Hub. [https://huggingface.co/models](https://huggingface.co/models)
-- Course 1 - [Operationalizing Models](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)
+- Course 1 - [Operationalizing Models](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)
 
 ---
 
-**Previous:** [Section 1.5 - Accuracy and Impact](./section-05-increasing-accuracy-and-real-world-impact.md)  
+**Previous:** [Section 1.5 - Accuracy and Impact](./section-05-increasing-accuracy-and-real-world-impact.md)
 **Next:** [Section 1.7 - Course Roadmap](./section-07-course-roadmap-from-math-to-research-frontiers.md)
 
 ---

@@ -204,7 +204,7 @@ Word: "**read**" (present tense vs past tense). Causal model at "read" sees only
 | Encoder-decoder (bidirectional encoder) | [Section 10.6](./section-06-encoder-decoder-sequence-models.md) |
 | Attention over encoder states | [Section 10.7](./section-07-attention-mechanism-preview.md) |
 | CNNs on sequences | [Chapter 09](../chapter-09-convolutional-networks/README.md) |
-| NLP tagging | [Course 1, Chapter 13](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-13-natural-language-processing/README.md) |
+| NLP tagging | [Course 1, Chapter 13](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-13-natural-language-processing/README.md) |
 
 ---
 

@@ -46,7 +46,7 @@ Goodfellow contrasts ICA with PCA/FA: ICA finds **independent** factors; PCA fin
 
 ## Nonlinear ICA Preview
 
-Nonlinear ICA and NICE (invertible stacks) extend to nonlinear mixing - foreshadows normalizing flows in [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-06-normalizing-flow-models/README.md). Linear ICA remains the conceptual baseline.
+Nonlinear ICA and NICE (invertible stacks) extend to nonlinear mixing - foreshadows normalizing flows in [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-06-normalizing-flow-models/README.md). Linear ICA remains the conceptual baseline.
 ---
 
 ## Worked Intuition Checklist
@@ -85,7 +85,7 @@ Modern transformers and diffusion models extend these foundations rather than re
 
 ## Notation and Conventions
 
-Follow [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md) and [GLOSSARY.md](../../GLOSSARY.md) throughout Course 3. Consistent notation lets you move between Chapters 12-14 and [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) without relearning symbols.
+Follow [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md) and [GLOSSARY.md](../../GLOSSARY.md) throughout Course 3. Consistent notation lets you move between Chapters 12-14 and [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) without relearning symbols.
 ---
 
 ## Self-Check Before Moving On
@@ -151,7 +151,7 @@ When translating Goodfellow's notation into PyTorch or JAX:
 | Topic | Where it deepens |
 |-------|------------------|
 | ICA audio demos | [Lab 13](./README.md) |
-| Flows | [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-06-normalizing-flow-models/README.md) |
+| Flows | [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-06-normalizing-flow-models/README.md) |
 
 ---
 

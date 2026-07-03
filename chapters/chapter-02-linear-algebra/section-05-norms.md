@@ -116,11 +116,11 @@ $$
 ---
 
 
-Used in [embedding similarity](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-04-text-classification/section-07-cosine-similarity-and-recommender-systems.md). Invariant to vector length - only direction matters.
+Used in [embedding similarity](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-04-text-classification/section-07-cosine-similarity-and-recommender-systems.md). Invariant to vector length - only direction matters.
 
 ## Distance from Norms
 
-$d(\mathbf{x}, \mathbf{y}) = \|\mathbf{x} - \mathbf{y}\|_p$ defines metric structure. L2 distance in feature space drives [k-NN](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/section-05-supervised-learning-k-nearest-neighbors.md); L1 is more robust in high dimensions for some retrieval tasks.
+$d(\mathbf{x}, \mathbf{y}) = \|\mathbf{x} - \mathbf{y}\|_p$ defines metric structure. L2 distance in feature space drives [k-NN](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/section-05-supervised-learning-k-nearest-neighbors.md); L1 is more robust in high dimensions for some retrieval tasks.
 
 ## Goodfellow's Perspective
 

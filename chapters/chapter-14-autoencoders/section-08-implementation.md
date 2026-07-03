@@ -229,9 +229,9 @@ Use validation reconstruction for model selection; keep test set for final anoma
 
 Implementation patterns here map directly to Course 4 generative stacks:
 
-- **VAE** - swap bottleneck for `VAEHead`, add `kl_gaussian` ([Chapter 03](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md))
-- **GAN encoder** - reuse `encode()` in BiGAN/ALI setups ([Chapter 04](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md))
-- **Diffusion** - replace single-step decode with noise prediction U-Net ([Chapter 08](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md))
+- **VAE** - swap bottleneck for `VAEHead`, add `kl_gaussian` ([Chapter 03](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md))
+- **GAN encoder** - reuse `encode()` in BiGAN/ALI setups ([Chapter 04](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md))
+- **Diffusion** - replace single-step decode with noise prediction U-Net ([Chapter 08](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md))
 
 Convolutional encoder backbones often match classification CNNs minus the final FC layer - enabling **transfer** from ImageNet weights ([Chapter 15, Section 5](../chapter-15-representation-learning/section-05-transfer-learning.md)).
 
@@ -271,7 +271,7 @@ Convolutional encoder backbones often match classification CNNs minus the final 
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 14. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - PyTorch documentation - ConvTranspose2d, autograd.
-- Course 4 - [Variational Autoencoders](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)
+- Course 4 - [Variational Autoencoders](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)
 - Lab - [Lab 14: Denoising Convolutional Autoencoder](./section-lab-14-autoencoders.md)
 
 ---

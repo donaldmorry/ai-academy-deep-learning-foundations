@@ -1,7 +1,7 @@
 # Section 6.1: Learning XOR
 
-> **Source:** *Deep Learning* — Goodfellow, Bengio & Courville, Chapter 6.1  
-> **Prerequisites:** [Chapter 05](../chapter-05-machine-learning-basics/README.md); [Course 1, Chapter 09](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-09-neural-networks/README.md)  
+> **Source:** *Deep Learning* — Goodfellow, Bengio & Courville, Chapter 6.1
+> **Prerequisites:** [Chapter 05](../chapter-05-machine-learning-basics/README.md); [Course 1, Chapter 09](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-09-neural-networks/README.md)
 > **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md) | **Math conventions:** [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md)
 
 ---

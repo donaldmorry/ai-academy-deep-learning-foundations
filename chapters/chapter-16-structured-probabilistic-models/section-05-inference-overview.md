@@ -53,7 +53,7 @@ p(x) = \sum_h p(x, h) \quad \text{or} \quad p(x) = \int p(x, z) \, dz
 $$
 > **Readable form:** Marginal likelihood requires summing all hidden configurations - intractable for large h or continuous z.
 
-**VAE amortized inference** ([Course 4, Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)):
+**VAE amortized inference** ([Course 4, Chapter 03 - VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)):
 
 $$
 q_\phi(z \mid x) \approx p(z \mid x), \quad \log p(x) \geq \mathbb{E}_{q}[\log p(x|z)] - \mathrm{KL}(q \| p(z))
@@ -168,12 +168,12 @@ Contrastive divergence trains RBMs without computing Z exactly ([Section 16.7](.
 
 Inference is the engine of generative deep learning:
 
-- **VAEs** ([Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) - variational + amortized inference
-- **GANs** ([Chapter 04 - GANs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - sidestep explicit inference; generator samples directly
-- **Diffusion** ([Chapter 08 - Diffusion Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - reverse-time inference as iterative denoising
-- **EBMs** ([Chapter 07 - Energy-Based Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)) - MCMC inference at sample time
+- **VAEs** ([Chapter 03 - VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) - variational + amortized inference
+- **GANs** ([Chapter 04 - GANs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - sidestep explicit inference; generator samples directly
+- **Diffusion** ([Chapter 08 - Diffusion Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - reverse-time inference as iterative denoising
+- **EBMs** ([Chapter 07 - Energy-Based Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)) - MCMC inference at sample time
 
-Multimodal models ([Chapter 13 - Multimodal](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) infer cross-modal alignment via contrastive learning.
+Multimodal models ([Chapter 13 - Multimodal](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) infer cross-modal alignment via contrastive learning.
 
 ---
 
@@ -211,7 +211,7 @@ Multimodal models ([Chapter 13 - Multimodal](https://github.com/Collaborative-ai
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 16.5. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Course 3 - [Chapter 17 - Monte Carlo Methods](../chapter-17-monte-carlo-methods/README.md)
-- Course 4 - [Variational Autoencoders](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)
+- Course 4 - [Variational Autoencoders](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)
 
 ---
 

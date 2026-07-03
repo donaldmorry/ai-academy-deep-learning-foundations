@@ -3,7 +3,7 @@
 > **Source:** *Deep Learning — Goodfellow, Bengio & Courville*, Chapter 3
 > **Part:** Part I: Applied Math and Machine Learning Basics
 > **Estimated time:** 12–14 hours
-> **Prerequisites:** [Chapter 02 — Linear Algebra](../chapter-02-linear-algebra/README.md); [Course 2 — Chapter 12: Quantifying Uncertainty](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-12-quantifying-uncertainty/README.md)
+> **Prerequisites:** [Chapter 02 — Linear Algebra](../chapter-02-linear-algebra/README.md); [Course 2 — Chapter 12: Quantifying Uncertainty](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-12-quantifying-uncertainty/README.md)
 
 ---
 
@@ -66,7 +66,7 @@ Fit a Gaussian to 1-D data via MLE. Derive and implement binary cross-entropy fr
 ## Prerequisites
 
 - [Chapter 02 — Linear Algebra](../chapter-02-linear-algebra/README.md)
-- [Course 2 — Chapter 12: Quantifying Uncertainty](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-12-quantifying-uncertainty/README.md)
+- [Course 2 — Chapter 12: Quantifying Uncertainty](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-12-quantifying-uncertainty/README.md)
 
 ---
 

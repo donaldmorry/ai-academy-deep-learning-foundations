@@ -66,7 +66,7 @@ for epoch in range(max_epochs):
             break
 ```
 
-Keras `EarlyStopping` callback automates this ([Course 1](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-09-neural-networks/section-08-callbacks-training-control-and-model-persistence.md)).
+Keras `EarlyStopping` callback automates this ([Course 1](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-09-neural-networks/section-08-callbacks-training-control-and-model-persistence.md)).
 
 ---
 

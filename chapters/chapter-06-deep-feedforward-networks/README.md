@@ -3,7 +3,7 @@
 > **Source:** *Deep Learning — Goodfellow, Bengio & Courville*, Chapter 6
 > **Part:** Part II: Deep Networks — Modern Practice
 > **Estimated time:** 14–15 hours
-> **Prerequisites:** [Chapter 05 — Machine Learning Basics](../chapter-05-machine-learning-basics/README.md); [Course 1 — Chapter 09: Neural Networks](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-09-neural-networks/README.md)
+> **Prerequisites:** [Chapter 05 — Machine Learning Basics](../chapter-05-machine-learning-basics/README.md); [Course 1 — Chapter 09: Neural Networks](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-09-neural-networks/README.md)
 
 ---
 
@@ -67,7 +67,7 @@ Implement a fully connected network in NumPy that solves XOR and classifies MNIS
 ## Prerequisites
 
 - [Chapter 05 — Machine Learning Basics](../chapter-05-machine-learning-basics/README.md)
-- [Course 1 — Chapter 09: Neural Networks](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-09-neural-networks/README.md)
+- [Course 1 — Chapter 09: Neural Networks](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-09-neural-networks/README.md)
 
 ---
 

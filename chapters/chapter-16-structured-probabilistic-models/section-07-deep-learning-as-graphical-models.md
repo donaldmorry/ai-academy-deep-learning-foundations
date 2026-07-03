@@ -54,7 +54,7 @@ $$
 $$
 > **Readable form:** Increase weights where data and hidden co-occur; decrease where model fantasizes co-activation - intractable negative phase approximated by short Gibbs chain.
 
-**CD-k**: start from data, run k Gibbs steps, treat result as negative sample. Connects to [Course 4, Chapter 07 - Energy-Based Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md).
+**CD-k**: start from data, run k Gibbs steps, treat result as negative sample. Connects to [Course 4, Chapter 07 - Energy-Based Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md).
 
 ```python
 import torch
@@ -108,7 +108,7 @@ Deterministic AE: $h = f(x)$, $\hat{x} = g(h)$ - not a proper latent variable mo
 $$
 p(z) p_\theta(x \mid z), \quad q_\phi(z \mid x)
 $$
-> **Readable form:** VAE is directed BN with inference network q - see [Course 4, Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md) and [Section 14.7](../chapter-14-autoencoders/section-07-from-autoencoders-to-vaes.md).
+> **Readable form:** VAE is directed BN with inference network q - see [Course 4, Chapter 03 - VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md) and [Section 14.7](../chapter-14-autoencoders/section-07-from-autoencoders-to-vaes.md).
 
 | Model | Graph type | Latent inference |
 |-------|------------|------------------|
@@ -162,11 +162,11 @@ Neural autoregressive models (PixelCNN) use **ordered** directed factorization w
 
 This section is the bridge to Course 4 generative chapters:
 
-- **VAEs** ([Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) - replace Gibbs with variational inference
-- **GANs** ([Chapter 04 - GANs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - implicit model, adversarial training instead of CD
-- **EBMs** ([Chapter 07 - Energy-Based Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)) - generalize RBM energy functions
-- **Diffusion** ([Chapter 08 - Diffusion Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - Markov chain over noise levels
-- **Multimodal** ([Chapter 13 - Multimodal Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) - joint graphical structure over modalities
+- **VAEs** ([Chapter 03 - VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) - replace Gibbs with variational inference
+- **GANs** ([Chapter 04 - GANs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - implicit model, adversarial training instead of CD
+- **EBMs** ([Chapter 07 - Energy-Based Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)) - generalize RBM energy functions
+- **Diffusion** ([Chapter 08 - Diffusion Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - Markov chain over noise levels
+- **Multimodal** ([Chapter 13 - Multimodal Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) - joint graphical structure over modalities
 
 ---
 
@@ -204,7 +204,7 @@ This section is the bridge to Course 4 generative chapters:
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 16.7. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Hinton, G. E., Osindero, S., & Teh, Y. W. (2006). A fast learning algorithm for deep belief nets.
-- Course 4 - [Energy-Based Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)
+- Course 4 - [Energy-Based Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)
 
 ---
 

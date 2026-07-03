@@ -3,7 +3,7 @@
 > **Source:** *Deep Learning — Goodfellow, Bengio & Courville*, Chapter 2
 > **Part:** Part I: Applied Math and Machine Learning Basics
 > **Estimated time:** 12–15 hours
-> **Prerequisites:** [Chapter 01 — Introduction](../chapter-01-introduction/README.md); [Course 1 — Chapter 06: PCA](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md)
+> **Prerequisites:** [Chapter 01 — Introduction](../chapter-01-introduction/README.md); [Course 1 — Chapter 06: PCA](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md)
 
 ---
 
@@ -64,7 +64,7 @@ Implement from scratch (NumPy only): matrix multiply, L2 norm, power iteration f
 ## Prerequisites
 
 - [Chapter 01 — Introduction](../chapter-01-introduction/README.md)
-- [Course 1 — Chapter 06: PCA](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md)
+- [Course 1 — Chapter 06: PCA](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md)
 
 ---
 

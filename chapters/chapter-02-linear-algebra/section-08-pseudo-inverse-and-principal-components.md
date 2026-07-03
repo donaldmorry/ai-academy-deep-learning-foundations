@@ -63,7 +63,7 @@ print("pinv vs lstsq max diff:", np.max(np.abs(x_pinv - x_lstsq)))
 
 ## Link to Course 1
 
-[Course 1 PCA](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md) applied these ideas; here you see the SVD derivation Goodfellow gives in Section 2.12.
+[Course 1 PCA](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md) applied these ideas; here you see the SVD derivation Goodfellow gives in Section 2.12.
 
 ## Applied Perspective (Goodfellow et al.)
 

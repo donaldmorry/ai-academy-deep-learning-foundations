@@ -217,7 +217,7 @@ When moving from NumPy to GPU tensors, watch **batch dimension**, **dtype** (`fl
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 17. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - [Chapter 18 - Contrastive Divergence](../chapter-18-partition-function/section-03-contrastive-divergence.md)
-- [Course 4 - Energy-Based Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)
+- [Course 4 - Energy-Based Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)
 
 ---
 

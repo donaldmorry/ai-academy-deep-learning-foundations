@@ -26,7 +26,7 @@ For symmetric $A = A^\top$:
 - All eigenvalues are **real**.
 - Eigenvectors for distinct eigenvalues are **orthogonal**.
 
-Covariance matrices in [PCA](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md) are symmetric positive semidefinite - eigendecomposition is always well-behaved in theory.
+Covariance matrices in [PCA](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md) are symmetric positive semidefinite - eigendecomposition is always well-behaved in theory.
 
 $$
 A = Q \Lambda Q^\top
@@ -50,7 +50,7 @@ For centered data matrix $X$ with covariance $C = \frac{1}{m-1}X^\top X$:
 - Eigenvector $\mathbf{v}_k$ with largest $\lambda_k$ = first principal component.
 - Variance along direction $\mathbf{v}_k$ equals $\lambda_k$.
 
-You saw PCA operationally in [Course 1, Chapter 06](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md); this section supplies the linear algebra foundation.
+You saw PCA operationally in [Course 1, Chapter 06](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md); this section supplies the linear algebra foundation.
 
 ---
 
@@ -148,7 +148,7 @@ For symmetric $A$, eigendecomposition and [SVD](./section-07-singular-value-deco
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 2.7. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - [Section 2.5 - Norms](./section-05-norms.md)
-- [Course 1 - PCA](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md)
+- [Course 1 - PCA](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md)
 
 ---
 

@@ -171,11 +171,11 @@ Structured models shine when **constraints** (grammar, biology, physics) must be
 
 Structured prediction interfaces with generative Course 4 chapters:
 
-- **Diffusion** ([Chapter 08 - Diffusion Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - temporal Markov chain structured over noise levels
-- **VAE sequential models** ([Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) - latent time series as chain BN
-- **GANs for structured output** ([Chapter 04 - GANs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - image-to-image with grid structure
-- **Multimodal alignment** ([Chapter 13 - Multimodal Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) - sequence-sequence CRF-like alignment via attention
-- **EBMs on graphs** ([Chapter 07 - Energy-Based Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)) - structured energy over configurations
+- **Diffusion** ([Chapter 08 - Diffusion Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - temporal Markov chain structured over noise levels
+- **VAE sequential models** ([Chapter 03 - VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) - latent time series as chain BN
+- **GANs for structured output** ([Chapter 04 - GANs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - image-to-image with grid structure
+- **Multimodal alignment** ([Chapter 13 - Multimodal Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) - sequence-sequence CRF-like alignment via attention
+- **EBMs on graphs** ([Chapter 07 - Energy-Based Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)) - structured energy over configurations
 
 ---
 
@@ -213,7 +213,7 @@ Structured prediction interfaces with generative Course 4 chapters:
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 16.8. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Lafferty, J., et al. (2001). Conditional random fields: Probabilistic models for segmenting and labeling sequence data.
-- Course 4 - [Multimodal Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)
+- Course 4 - [Multimodal Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)
 - Lab - [Lab 16: Graphical Model Inference](./section-lab-16-structured-probabilistic-models.md)
 
 ---

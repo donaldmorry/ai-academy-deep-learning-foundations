@@ -219,7 +219,7 @@ Goodfellow's Chapter 7 treats these as complementary tools operating on differen
 
 ## Connection to Course 1
 
-In [Course 1, Chapter 09](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-09-neural-networks/README.md), you applied `kernel_regularizer` in Keras without the full theory. This chapter explains **what** those penalties do in the loss landscape and **when** to combine them with dropout and augmentation from [Course 1, Chapter 10](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md).
+In [Course 1, Chapter 09](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-09-neural-networks/README.md), you applied `kernel_regularizer` in Keras without the full theory. This chapter explains **what** those penalties do in the loss landscape and **when** to combine them with dropout and augmentation from [Course 1, Chapter 10](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-10-convolutional-neural-networks/README.md).
 
 ---
 

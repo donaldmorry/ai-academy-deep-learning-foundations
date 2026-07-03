@@ -92,7 +92,7 @@ print(f"Fraction within 1σ: {within_1sigma:.3f} (theory: 0.683)")
 **Deep learning links:**
 - MSE loss ↔ Gaussian noise on targets (maximizing likelihood)
 - Weight decay ↔ Gaussian prior on weights (MAP estimation, [Section 5.7](../chapter-05-machine-learning-basics/section-07-bayesian-statistics.md))
-- VAE latent spaces are often Gaussian ([Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md))
+- VAE latent spaces are often Gaussian ([Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md))
 
 ---
 

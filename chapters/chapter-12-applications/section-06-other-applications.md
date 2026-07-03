@@ -26,7 +26,7 @@ Limited labeled assays make **transfer learning** and **semi-supervised** method
 
 ## Games and Reinforcement Learning
 
-Game-playing systems (Atari DQN, AlphaGo era) combine deep nets with **reinforcement learning**: policy and value networks map states to actions. Goodfellow connects this to [Course 2](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-22-reinforcement-learning/README.md) rational agents maximizing cumulative reward.
+Game-playing systems (Atari DQN, AlphaGo era) combine deep nets with **reinforcement learning**: policy and value networks map states to actions. Goodfellow connects this to [Course 2](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-22-reinforcement-learning/README.md) rational agents maximizing cumulative reward.
 
 $$
 \pi(a \mid s) = \text{{softmax}}(f_\theta(s))
@@ -91,7 +91,7 @@ Modern transformers and diffusion models extend these foundations rather than re
 
 ## Notation and Conventions
 
-Follow [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md) and [GLOSSARY.md](../../GLOSSARY.md) throughout Course 3. Consistent notation lets you move between Chapters 12-14 and [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) without relearning symbols.
+Follow [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md) and [GLOSSARY.md](../../GLOSSARY.md) throughout Course 3. Consistent notation lets you move between Chapters 12-14 and [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-01-generative-modeling/README.md) without relearning symbols.
 ---
 
 ## Self-Check Before Moving On
@@ -158,8 +158,8 @@ When translating Goodfellow's notation into PyTorch or JAX:
 
 | Topic | Where it deepens |
 |-------|------------------|
-| Reinforcement learning | [Course 2](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-22-reinforcement-learning/README.md) |
-| Time series ML | [Course 1](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/README.md) |
+| Reinforcement learning | [Course 2](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-22-reinforcement-learning/README.md) |
+| Time series ML | [Course 1](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/README.md) |
 
 ---
 

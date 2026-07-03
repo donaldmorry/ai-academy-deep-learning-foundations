@@ -1,8 +1,8 @@
 # Section 1.2: Who Should Read This Book?
 
-> **Source:** *Deep Learning* - Goodfellow, Bengio & Courville, Chapter 1 (opening sections)  
-> **Prerequisites:** [Section 1.1 - What Is Deep Learning?](./section-01-what-is-deep-learning.md); [Course 1 complete workflow](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/section-06-the-ml-workflow-and-data-hygiene.md)  
-> **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md)    
+> **Source:** *Deep Learning* - Goodfellow, Bengio & Courville, Chapter 1 (opening sections)
+> **Prerequisites:** [Section 1.1 - What Is Deep Learning?](./section-01-what-is-deep-learning.md); [Course 1 complete workflow](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/section-06-the-ml-workflow-and-data-hygiene.md)
+> **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md)
 > **Math conventions:** [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md)
 
 ---
@@ -13,8 +13,8 @@ Goodfellow's *Deep Learning* is the field's reference textbook - closer to Knuth
 
 Think of the book as a **gym membership**, not a **delivered meal**:
 
-- **Course 1** ([Applied ML & AI](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/README.md)) taught you to cook familiar recipes - train a classifier, tune hyperparameters, deploy a model.
-- **Course 2** ([AI: A Modern Approach](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/README.md)) taught you the restaurant's business plan - agents, search, logic, probability.
+- **Course 1** ([Applied ML & AI](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/README.md)) taught you to cook familiar recipes - train a classifier, tune hyperparameters, deploy a model.
+- **Course 2** ([AI: A Modern Approach](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/README.md)) taught you the restaurant's business plan - agents, search, logic, probability.
 - **Course 3** (this course) teaches you **food chemistry** - why heat denatures proteins, why salt modulates flavor, why ratios matter.
 
 You can eat well without chemistry. You cannot invent new cuisine without it.
@@ -27,25 +27,25 @@ Goodfellow et al. explicitly address overlapping reader profiles:
 
 ### 1. Undergraduate or Graduate Students
 
-**You want:** Foundations for research or advanced industry roles.  
-**You need:** Comfort with linear algebra, calculus, and probability - or willingness to learn them in [Chapters 02-03](../chapter-02-linear-algebra/README.md).  
+**You want:** Foundations for research or advanced industry roles.
+**You need:** Comfort with linear algebra, calculus, and probability - or willingness to learn them in [Chapters 02-03](../chapter-02-linear-algebra/README.md).
 **You get:** Proofs, derivations, and connections to open research problems in Part III.
 
-If you completed [Course 2, Appendix A](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-a-mathematical-background/README.md) and Course 1's labs, you are in range. Gaps in eigenvalues or Bayes' rule are fixable; gaps in "what is a derivative?" require remedial work first.
+If you completed [Course 2, Appendix A](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-a-mathematical-background/README.md) and Course 1's labs, you are in range. Gaps in eigenvalues or Bayes' rule are fixable; gaps in "what is a derivative?" require remedial work first.
 
 ### 2. Software Engineers and Data Scientists
 
-**You want:** To move from framework user to system designer.  
-**You need:** Practical ML experience (Course 1) plus patience for notation.  
+**You want:** To move from framework user to system designer.
+**You need:** Practical ML experience (Course 1) plus patience for notation.
 **You get:** Design principles for architectures, optimization, regularization, and debugging - the material behind PyTorch errors that currently feel mystical.
 
 > **Readable form:** You've driven the car. This course opens the hood and explains the drivetrain - you don't need to smelt your own steel, but you should know what the transmission does when you shift.
 
 ### 3. Researchers Entering Deep Learning
 
-**You want:** A unified map of the territory before specializing.  
-**You need:** Mathematical maturity; prior exposure to ML theory helps.  
-**You get:** Historical context, notation standards, and pointers to frontier topics (generative models, approximate inference) that lead to [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md).
+**You want:** A unified map of the territory before specializing.
+**You need:** Mathematical maturity; prior exposure to ML theory helps.
+**You get:** Historical context, notation standards, and pointers to frontier topics (generative models, approximate inference) that lead to [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md).
 
 ---
 
@@ -78,7 +78,7 @@ Humorous analogy: skipping the math prerequisites is like joining an orchestra b
 Goodfellow recommends **non-linear reading** for practitioners:
 
 1. **Skim Part I** if rusty on math - our chapters provide guided paths.
-2. **Study Part II deeply** - feedforward nets, CNNs, RNNs, methodology. This is where [Course 1, Chapters 09-10](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-09-neural-networks/README.md) go from practice to theory.
+2. **Study Part II deeply** - feedforward nets, CNNs, RNNs, methodology. This is where [Course 1, Chapters 09-10](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-09-neural-networks/README.md) go from practice to theory.
 3. **Treat Part III as reference** until you need generative modeling, then follow into Course 4.
 
 ### Exercises and Code
@@ -114,10 +114,10 @@ If analytic and numeric gradients disagree in your own network code later, you h
 | Latest architecture zoo (2024-2026) | Foundational theory; supplement with papers |
 | Framework tutorial | Concepts transfer across PyTorch, JAX, TensorFlow |
 | Cookbook of hyperparameters | Principles for choosing them yourself |
-| Ethics / policy treatise | See [Course 2, Chapter 27](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-27-philosophy-ethics-safety/README.md) |
+| Ethics / policy treatise | See [Course 2, Chapter 27](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-27-philosophy-ethics-safety/README.md) |
 | Replacement for Course 1 labs | Theory without practice is inert - keep coding |
 
-The book's 2016 publication date means it predates Transformers as the default NLP architecture. Our course and [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-09-transformers/README.md) extend the foundations to modern systems.
+The book's 2016 publication date means it predates Transformers as the default NLP architecture. Our course and [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-09-transformers/README.md) extend the foundations to modern systems.
 
 ---
 
@@ -144,9 +144,9 @@ Care about generative AI primarily?
 
 | Prior course | What it gives you for this book
 |--------------|--------------------------------|
-| [Course 1](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/README.md) | Data pipelines, baselines, CNN intuition, when DL wins |
-| [Course 2](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/README.md) | Agent framing, search + learning hybrids, probability foundations |
-| [Course 2, Ch. 21](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-21-deep-learning/README.md) | Conceptual overlap - this course is the mathematical deepening |
+| [Course 1](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/README.md) | Data pipelines, baselines, CNN intuition, when DL wins |
+| [Course 2](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/README.md) | Agent framing, search + learning hybrids, probability foundations |
+| [Course 2, Ch. 21](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-21-deep-learning/README.md) | Conceptual overlap - this course is the mathematical deepening |
 
 Goodfellow explicitly bridges academic ML and large-scale industrial practice. If Course 1 felt like "make it work," Course 3 asks "why does it work, and when will it fail?"
 
@@ -175,11 +175,11 @@ Goodfellow explicitly bridges academic ML and large-scale industrial practice. I
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Preface and Chapter 1. [https://www.deeplearningbook.org/contents/intro.html](https://www.deeplearningbook.org/contents/intro.html)
 - MIT OpenCourseWare - Linear Algebra (Strang). [https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/)
 - Khan Academy - Multivariable calculus. [https://www.khanacademy.org/math/multivariable-calculus](https://www.khanacademy.org/math/multivariable-calculus)
-- Course 2 - [Mathematical Background](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-a-mathematical-background/README.md)
+- Course 2 - [Mathematical Background](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-a-mathematical-background/README.md)
 
 ---
 
-**Previous:** [Section 1.1 - What Is Deep Learning?](./section-01-what-is-deep-learning.md)  
+**Previous:** [Section 1.1 - What Is Deep Learning?](./section-01-what-is-deep-learning.md)
 **Next:** [Section 1.3 - Historical Trends](./section-03-historical-trends-in-deep-learning.md)
 
 

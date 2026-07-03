@@ -1,8 +1,8 @@
 # Section 1.3: Historical Trends in Deep Learning
 
-> **Source:** *Deep Learning* - Goodfellow, Bengio & Courville, Chapter 1.2  
-> **Prerequisites:** [Section 1.1](./section-01-what-is-deep-learning.md); [Course 2, Chapter 01 - History of AI](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-01-introduction/README.md)  
-> **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md)    
+> **Source:** *Deep Learning* - Goodfellow, Bengio & Courville, Chapter 1.2
+> **Prerequisites:** [Section 1.1](./section-01-what-is-deep-learning.md); [Course 2, Chapter 01 - History of AI](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-01-introduction/README.md)
+> **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md)
 > **Math conventions:** [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md)
 
 ---
@@ -67,9 +67,9 @@ Yet by the mid-1990s, **support vector machines** and **kernel methods** dominat
 
 **2012 - AlexNet (Krizhevsky, Sutskever & Hinton):** Won ImageNet with deep convolutional nets on GPUs, cutting error dramatically. The **ImageNet moment** - when industry and academia simultaneously believed depth + data + GPUs was the path forward.
 
-**2014-2016 - Sequence and attention precursors:** Seq2seq, attention mechanisms - bridges to Transformers in [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-09-transformers/README.md).
+**2014-2016 - Sequence and attention precursors:** Seq2seq, attention mechanisms - bridges to Transformers in [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-09-transformers/README.md).
 
-**2016 - AlphaGo:** Deep networks + Monte Carlo tree search ([Course 2, Ch. 5](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-05-adversarial-search-games/README.md)) - hybrid AI beating a Go world champion.
+**2016 - AlphaGo:** Deep networks + Monte Carlo tree search ([Course 2, Ch. 5](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-05-adversarial-search-games/README.md)) - hybrid AI beating a Go world champion.
 
 **2017+ - Transformers, LLMs, diffusion:** Beyond the book's first edition but continuous with its themes - scale, end-to-end learning, [representation learning](../../GLOSSARY.md#representation-learning).
 
@@ -129,10 +129,10 @@ Deep networks naturally learn distributed codes - robust to noise, compositional
 
 ## Connection to Course 2's AI History
 
-[Russell & Norvig's historical arc](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-01-introduction/README.md) emphasizes symbolic AI, expert systems, and statistical learning. Goodfellow's neural-centric history complements that view:
+[Russell & Norvig's historical arc](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-01-introduction/README.md) emphasizes symbolic AI, expert systems, and statistical learning. Goodfellow's neural-centric history complements that view:
 
 - **Expert systems (1980s):** Hand-coded knowledge - brittle, expensive to maintain. Contrast with learned representations in [Section 1.1](./section-01-what-is-deep-learning.md).
-- **Statistical ML (1990s-2000s):** SVMs, boosting ([Course 1, Chapter 02](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-02-regression-models/README.md)) - still essential baselines.
+- **Statistical ML (1990s-2000s):** SVMs, boosting ([Course 1, Chapter 02](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-02-regression-models/README.md)) - still essential baselines.
 - **Deep learning (2010s-):** Default for perception and generative modeling at scale.
 
 Modern systems mix all three: a self-driving stack combines deep perception, probabilistic fusion, and planning search.
@@ -185,11 +185,11 @@ This section's history is not nostalgia - when your own deep net fails to learn 
 - Rumelhart, D. E., Hinton, G. E., & Williams, R. J. (1986). Learning representations by back-propagating errors. *Nature*, 323(6088), 533-536. [https://www.nature.com/articles/323533a0](https://www.nature.com/articles/323533a0)
 - Krizhevsky, A., Sutskever, I., & Hinton, G. E. (2012). ImageNet Classification with Deep Convolutional Neural Networks. [https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks](https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks)
 - Minsky, M., & Papert, S. (1969). *Perceptrons*. MIT Press.
-- Course 2 - [Introduction to AI History](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-01-introduction/README.md)
+- Course 2 - [Introduction to AI History](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-01-introduction/README.md)
 
 ---
 
-**Previous:** [Section 1.2 - Who Should Read This Book?](./section-02-who-should-read-this-book.md)  
+**Previous:** [Section 1.2 - Who Should Read This Book?](./section-02-who-should-read-this-book.md)
 **Next:** [Section 1.4 - Dataset and Model Scale](./section-04-increasing-dataset-and-model-scale.md)
 
 ---

@@ -70,7 +70,7 @@ After this chapter, read a generative-model paper by asking:
 4. What diagnostic reveals whether the approximation is failing?
 5. Does sample quality agree with likelihood or task metrics?
 
-Societal context matters too: [Course 2, Chapter 28](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-28-future-of-ai/README.md) asks how these technical systems fit into broader AI trajectories.
+Societal context matters too: [Course 2, Chapter 28](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-28-future-of-ai/README.md) asks how these technical systems fit into broader AI trajectories.
 
 ---
 
@@ -134,7 +134,7 @@ Work on paper before the lab:
 1. Which expectations in the objective are under $p_\text{data}$ vs $p_\theta$ vs $q$?
 2. Draw a 4-node graphical model where this method succeeds vs fails.
 3. Explain the method with one analogy and one equation to a peer.
-4. Which [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md) chapter scales this idea to production?
+4. Which [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md) chapter scales this idea to production?
 
 ---
 
@@ -167,7 +167,7 @@ the vocabulary changes; the intractability theme remains.
 
 | Topic | Where it deepens |
 |-------|------------------|
-| Course 4 | [Generative DL](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md) |
+| Course 4 | [Generative DL](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md) |
 
 ---
 

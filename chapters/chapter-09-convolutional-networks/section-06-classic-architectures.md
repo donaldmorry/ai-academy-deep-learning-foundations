@@ -76,7 +76,7 @@ Block: [Conv3×3 → ReLU] × 2 → MaxPool2×2  (×5 blocks, channels 64→128�
 | Double conv before pool | Repeated pattern in detectors |
 | Simplicity aids transfer | Still used as backbone for segmentation |
 
-**Cost:** 138M parameters — heavy for inference. VGG features remain popular for perceptual loss in generative models ([Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md)).
+**Cost:** 138M parameters — heavy for inference. VGG features remain popular for perceptual loss in generative models ([Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md)).
 
 ---
 

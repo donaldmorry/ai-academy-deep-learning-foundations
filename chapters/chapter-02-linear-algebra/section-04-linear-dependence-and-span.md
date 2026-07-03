@@ -147,7 +147,7 @@ For centered data matrix $X \in \mathbb{R}^{m \times d}$ with $m$ examples and $
 - $\text{rank}(X) \leq \min(m, d)$.
 - If $m < d$, at most $m$ independent directions - curse of dimensionality preview ([Chapter 05](../chapter-05-machine-learning-basics/README.md)).
 
-[PCA](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md) uses eigendecomposition of $X^\top X$, whose rank equals $\text{rank}(X)$.
+[PCA](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md) uses eigendecomposition of $X^\top X$, whose rank equals $\text{rank}(X)$.
 
 ---
 

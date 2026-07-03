@@ -161,11 +161,11 @@ Goodfellow (Ch. 15.2) cites Hinton's 1986 result: distributed internal codes gen
 
 Generative and multimodal models rely on distributed codes:
 
-- **VAE latents** ([Chapter 03](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) - continuous distributed $z$
-- **GAN latent vectors** ([Chapter 04](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - $z \in \mathbb{R}^{512}$ controls many semantic attributes jointly
-- **CLIP embeddings** ([Chapter 13](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) - shared distributed space for vision and language
+- **VAE latents** ([Chapter 03](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) - continuous distributed $z$
+- **GAN latent vectors** ([Chapter 04](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - $z \in \mathbb{R}^{512}$ controls many semantic attributes jointly
+- **CLIP embeddings** ([Chapter 13](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) - shared distributed space for vision and language
 
-Diffusion models ([Chapter 08](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) operate in pixel space but U-Net internals use distributed feature maps at each scale.
+Diffusion models ([Chapter 08](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) operate in pixel space but U-Net internals use distributed feature maps at each scale.
 
 ---
 
@@ -217,7 +217,7 @@ Goodfellow's taxonomy: **localist** codes for indexing; **distributed** for gene
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 15.2. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Hinton, G. E. (1984). Distributed representations.
 - Mikolov, T., et al. (2013). Efficient estimation of word representations in vector space.
-- Course 4 - [GANs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)
+- Course 4 - [GANs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)
 
 ---
 

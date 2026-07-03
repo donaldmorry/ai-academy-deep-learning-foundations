@@ -102,7 +102,7 @@ $$
 $$
 > **Readable form:** Minimize reconstruction error from encoding-decoding a corrupted input.
 
-The encoder $f$ must capture robust structure; noise prevents identity mapping. Diffusion models ([Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md)) extend this idea iteratively.
+The encoder $f$ must capture robust structure; noise prevents identity mapping. Diffusion models ([Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md)) extend this idea iteratively.
 
 ---
 

@@ -228,7 +228,7 @@ With $|w| = 1.1$: $1.1^{14} \approx 3.8$ — gradient explodes. Real networks wi
 | LSTM gating solution | [Section 10.3](./section-03-lstm-architecture.md) |
 | Optimization cliffs | [Chapter 08 — Optimization](../chapter-08-optimization/README.md) |
 | Practical training | [Section 10.9](./section-09-practical-sequence-training.md) |
-| Transformers (no recurrence) | [Course 2, Chapter 24](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-24-deep-learning-nlp/README.md) |
+| Transformers (no recurrence) | [Course 2, Chapter 24](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-24-deep-learning-nlp/README.md) |
 
 ---
 

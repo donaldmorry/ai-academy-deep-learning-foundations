@@ -91,7 +91,7 @@ Goodfellow and Bahdanau et al. (2015) observe: a **fixed-size** $\mathbf{C}$ can
 | Sutskever et al. (2014) | Standalone seq2seq; state-of-the-art translation |
 | Bahdanau et al. (2015) | Attention over encoder states |
 
-Seq2seq established [RNNs](../../GLOSSARY.md#recurrent-neural-network-rnn) as the dominant NMT paradigm before Transformers ([Course 2](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/README.md)).
+Seq2seq established [RNNs](../../GLOSSARY.md#recurrent-neural-network-rnn) as the dominant NMT paradigm before Transformers ([Course 2](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/README.md)).
 
 ---
 
@@ -208,7 +208,7 @@ At inference: feed model's own predictions → **exposure bias** if training alw
 | Attention fix | [Section 10.7](./section-07-attention-mechanism-preview.md) |
 | Teacher forcing | [Section 10.9](./section-09-practical-sequence-training.md) |
 | [Encoder-decoder](../../GLOSSARY.md#encoder-decoder) glossary | Course 1, Chapter 13 |
-| Transformers | [Course 2, Chapter 24](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-24-deep-learning-nlp/README.md) |
+| Transformers | [Course 2, Chapter 24](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-24-deep-learning-nlp/README.md) |
 
 ---
 

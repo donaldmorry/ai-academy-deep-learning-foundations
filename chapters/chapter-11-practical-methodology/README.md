@@ -3,7 +3,7 @@
 > **Source:** *Deep Learning — Goodfellow, Bengio & Courville*, Chapter 11
 > **Part:** Part II: Deep Networks — Modern Practice
 > **Estimated time:** 10–12 hours
-> **Prerequisites:** [Chapter 10 — Sequence Modeling](../chapter-10-sequence-modeling/README.md); [Course 1 — Chapter 07: Operationalizing Models](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)
+> **Prerequisites:** [Chapter 10 — Sequence Modeling](../chapter-10-sequence-modeling/README.md); [Course 1 — Chapter 07: Operationalizing Models](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)
 
 ---
 
@@ -66,7 +66,7 @@ Define a classification problem, establish three baselines, train a deep model, 
 ## Prerequisites
 
 - [Chapter 10 — Sequence Modeling](../chapter-10-sequence-modeling/README.md)
-- [Course 1 — Chapter 07: Operationalizing Models](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)
+- [Course 1 — Chapter 07: Operationalizing Models](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)
 
 ---
 

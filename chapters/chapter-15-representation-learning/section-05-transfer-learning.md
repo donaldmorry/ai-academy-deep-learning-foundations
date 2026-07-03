@@ -154,11 +154,11 @@ $$
 
 Generative pretrained models transfer representations:
 
-- **CLIP** ([Chapter 13 - Multimodal](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) - zero-shot classification via text prompts
-- **Stable Diffusion encoder** ([Chapter 08 - Diffusion](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - U-Net features for editing tasks
-- **GAN discriminators** ([Chapter 04 - GANs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - feature extraction for style transfer
+- **CLIP** ([Chapter 13 - Multimodal](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) - zero-shot classification via text prompts
+- **Stable Diffusion encoder** ([Chapter 08 - Diffusion](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - U-Net features for editing tasks
+- **GAN discriminators** ([Chapter 04 - GANs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - feature extraction for style transfer
 
-VAE encoders ([Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) transfer latents for semi-supervised classification ([Section 15.6](./section-06-semi-supervised-learning.md)).
+VAE encoders ([Chapter 03 - VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) transfer latents for semi-supervised classification ([Section 15.6](./section-06-semi-supervised-learning.md)).
 
 ---
 
@@ -210,7 +210,7 @@ VAE encoders ([Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 15.5. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Yosinski, J., et al. (2014). How transferable are features in deep neural networks?
 - Kirkpatrick, J., et al. (2017). Overcoming catastrophic forgetting in neural networks (EWC).
-- Course 4 - [Multimodal Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)
+- Course 4 - [Multimodal Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)
 
 ---
 

@@ -28,7 +28,7 @@ $$
 
 **Naive Bayes** with EM: treat missing labels as latent; E-step assigns soft $p(y \mid x)$; M-step updates class conditionals.
 
-Deep variant: **VAE + classifier** - encoder $q(z \mid x)$, decoder $p(x \mid z)$, classifier $p(y \mid z)$. Unlabeled points train reconstruction; labeled points also train classification. See [Course 4, Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md).
+Deep variant: **VAE + classifier** - encoder $q(z \mid x)$, decoder $p(x \mid z)$, classifier $p(y \mid z)$. Unlabeled points train reconstruction; labeled points also train classification. See [Course 4, Chapter 03 - VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md).
 
 $$
 \mathcal{L} = \mathcal{L}_{\text{sup}}(y \mid x) + \lambda \mathcal{L}_{\text{unsup}}(x)
@@ -105,7 +105,7 @@ $$
 $$
 > **Readable form:** Labeled points condition both encoder and decoder on y; unlabeled points integrate over y or use M1-style $q(z|x)$ - generative SSL in one graphical model.
 
-Full treatment in [Course 4, Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md).
+Full treatment in [Course 4, Chapter 03 - VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md).
 
 ---
 
@@ -143,12 +143,12 @@ Goodfellow notes **consistency regularization** often outperforms explicit gener
 
 Generative SSL connects to Course 4:
 
-- **VAE semi-supervised** ([Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) - M1 + M2 Kingma models
-- **GAN feature matching** ([Chapter 04 - GANs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - discriminator structure for class boundaries
-- **Diffusion representations** ([Chapter 08 - Diffusion](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - pretrained encoders + few labels
-- **Multimodal alignment** ([Chapter 13 - Multimodal](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) - image unlabeled, text labels weakly paired
+- **VAE semi-supervised** ([Chapter 03 - VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)) - M1 + M2 Kingma models
+- **GAN feature matching** ([Chapter 04 - GANs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - discriminator structure for class boundaries
+- **Diffusion representations** ([Chapter 08 - Diffusion](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - pretrained encoders + few labels
+- **Multimodal alignment** ([Chapter 13 - Multimodal](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) - image unlabeled, text labels weakly paired
 
-Energy models ([Chapter 07 - EBMs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)) define density low on boundaries by construction.
+Energy models ([Chapter 07 - EBMs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md)) define density low on boundaries by construction.
 
 ---
 
@@ -208,7 +208,7 @@ Kingma et al. (2014) semi-supervised VAE (M1/M2) showed generative $p(x \mid z,y
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 15.6. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Kingma, D. P., et al. (2014). Semi-supervised learning with deep generative models.
 - Sohn, K., et al. (2020). FixMatch: Simplifying semi-supervised learning with consistency and confidence.
-- Course 4 - [Variational Autoencoders](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)
+- Course 4 - [Variational Autoencoders](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)
 
 ---
 

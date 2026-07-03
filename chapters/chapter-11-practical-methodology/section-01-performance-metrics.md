@@ -1,7 +1,7 @@
 # Section 11.1: Performance Metrics
 
-> **Source:** *Deep Learning* — Goodfellow, Bengio & Courville, Chapter 11.1  
-> **Prerequisites:** [Chapter 10 — Sequence Modeling](../chapter-10-sequence-modeling/README.md); [Course 1, Chapter 07](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)  
+> **Source:** *Deep Learning* — Goodfellow, Bengio & Courville, Chapter 11.1
+> **Prerequisites:** [Chapter 10 — Sequence Modeling](../chapter-10-sequence-modeling/README.md); [Course 1, Chapter 07](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md)
 > **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md) | **Math conventions:** [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md)
 
 ---
@@ -100,7 +100,7 @@ You can always get 100% accuracy by answering nothing (0% coverage). Street View
 | Regression | [MSE](../../GLOSSARY.md#mse-mean-squared-error), [MAE](../../GLOSSARY.md#mae-mean-absolute-error) | Average prediction error |
 | Language modeling | Perplexity | Effective vocabulary size per token |
 | Machine translation | [BLEU](../../GLOSSARY.md#bleu-score) | N-gram overlap with reference |
-| Generation (preview) | FID | Distribution distance in feature space ([Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md)) |
+| Generation (preview) | FID | Distribution distance in feature space ([Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md)) |
 
 **Perplexity** for a sequence model:
 
@@ -199,9 +199,9 @@ Define the metric **before** changing architectures or collecting data.
 ## Connections
 
 - **Training objectives:** [Chapter 05 — Machine Learning Basics](../chapter-05-machine-learning-basics/README.md) links loss functions to probabilistic models.
-- **Imbalanced classification:** [Course 1, Chapter 04](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-04-text-classification/README.md) uses precision-oriented baselines.
+- **Imbalanced classification:** [Course 1, Chapter 04](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-04-text-classification/README.md) uses precision-oriented baselines.
 - **Full Street View case study:** [Section 11.6](./section-06-error-analysis.md).
-- **Operational deployment:** [Course 1, Chapter 07](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md).
+- **Operational deployment:** [Course 1, Chapter 07](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-07-operationalizing-models/README.md).
 
 ---
 

@@ -147,7 +147,7 @@ For batching, images are padded to a common size or processed individually. Good
 
 ## Connection to Object Detection
 
-[Course 1, Chapter 12](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-12-object-detection/README.md) builds on structured outputs: R-CNN family uses conv feature maps + [RoI pooling](../../GLOSSARY.md#roi-pooling) to classify region proposals. Modern single-shot detectors (YOLO, RetinaNet) predict structured tensors in one forward pass.
+[Course 1, Chapter 12](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-12-object-detection/README.md) builds on structured outputs: R-CNN family uses conv feature maps + [RoI pooling](../../GLOSSARY.md#roi-pooling) to classify region proposals. Modern single-shot detectors (YOLO, RetinaNet) predict structured tensors in one forward pass.
 
 ---
 

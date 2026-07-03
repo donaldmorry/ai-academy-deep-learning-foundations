@@ -99,7 +99,7 @@ Work on paper before the lab:
 1. Which expectations in the objective are under $p_\text{data}$ vs $p_\theta$ vs $q$?
 2. Draw a 4-node graphical model where this method succeeds vs fails.
 3. Explain the method with one analogy and one equation to a peer.
-4. Which [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md) chapter scales this idea to production?
+4. Which [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md) chapter scales this idea to production?
 
 ---
 
@@ -132,7 +132,7 @@ the vocabulary changes; the intractability theme remains.
 
 | Topic | Where it deepens |
 |-------|------------------|
-| Course 4 | [Generative DL](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md) |
+| Course 4 | [Generative DL](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md) |
 
 ---
 

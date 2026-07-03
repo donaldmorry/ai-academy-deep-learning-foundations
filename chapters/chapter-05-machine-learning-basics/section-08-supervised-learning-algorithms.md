@@ -136,9 +136,9 @@ Same penalties appear as weight decay in neural networks ([Section 5.4](./sectio
 ## Connection to Course 1
 
 Course 1 operationalizes these ideas in scikit-learn and Keras:
-- [Chapter 02 — Regression](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-02-regression-models/README.md)
-- [Chapter 03 — Classification](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-03-classification-models/README.md)
-- [Chapter 09 — Neural Networks](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-09-neural-networks/README.md)
+- [Chapter 02 — Regression](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-02-regression-models/README.md)
+- [Chapter 03 — Classification](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-03-classification-models/README.md)
+- [Chapter 09 — Neural Networks](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-09-neural-networks/README.md)
 
 Course 3 explains *why* MSE and cross-entropy are the right losses.
 
@@ -232,7 +232,7 @@ Adding hidden layers between $X$ and the linear output transforms this into a de
 ## References
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 5.7. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
-- Course 1 — [Chapter 03: Classification Models](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-03-classification-models/README.md)
+- Course 1 — [Chapter 03: Classification Models](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-03-classification-models/README.md)
 
 ---
 

@@ -1,7 +1,7 @@
 # Section 3.4: Bayes' Rule
 
-> **Source:** *Deep Learning* — Goodfellow, Bengio & Courville, Chapter 3.11  
-> **Prerequisites:** [Section 3.2](./section-02-random-variables.md); [Course 2, Chapter 12](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-12-quantifying-uncertainty/README.md)  
+> **Source:** *Deep Learning* — Goodfellow, Bengio & Courville, Chapter 3.11
+> **Prerequisites:** [Section 3.2](./section-02-random-variables.md); [Course 2, Chapter 12](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-12-quantifying-uncertainty/README.md)
 > **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md) | **Math conventions:** [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md)
 
 ---
@@ -111,7 +111,7 @@ P(\mathbf{x} \mid y) = \prod_{j=1}^{n} P(x_j \mid y)
 $$
 > **Readable form:** Likelihood factors into per-feature terms — tractable even in high dimensions.
 
-See [Course 1, Naive Bayes](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-04-text-classification/section-04-naive-bayes-for-text.md) and [Course 2, Chapter 12](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-12-quantifying-uncertainty/section-06-naive-bayes-classifier.md).
+See [Course 1, Naive Bayes](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-04-text-classification/section-04-naive-bayes-for-text.md) and [Course 2, Chapter 12](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-12-quantifying-uncertainty/section-06-naive-bayes-classifier.md).
 
 ---
 
@@ -262,7 +262,7 @@ Bayes' rule is the single equation that connects priors, likelihoods, and poster
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 3.11. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - [GLOSSARY: Bayes' Rule](../../GLOSSARY.md#bayes-rule)
-- Course 2 — [Section 12.5: Bayes' Rule Applications](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-12-quantifying-uncertainty/section-05-bayes-rule-applications.md)
+- Course 2 — [Section 12.5: Bayes' Rule Applications](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-12-quantifying-uncertainty/section-05-bayes-rule-applications.md)
 
 ---
 

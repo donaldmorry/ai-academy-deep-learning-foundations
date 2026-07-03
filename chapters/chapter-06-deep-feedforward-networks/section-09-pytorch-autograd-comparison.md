@@ -235,7 +235,7 @@ Compare accuracy and loss curves to NumPy implementation — should match within
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 6. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - [GLOSSARY: Backpropagation](../../GLOSSARY.md#backpropagation) | [MLP](../../GLOSSARY.md#mlp)
 - [Lab 06 — MLP from Scratch](./section-lab-06-deep-feedforward-networks.md)
-- Course 1 — [Chapter 09: Neural Networks](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-09-neural-networks/README.md)
+- Course 1 — [Chapter 09: Neural Networks](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-09-neural-networks/README.md)
 
 ---
 

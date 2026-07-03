@@ -1,7 +1,7 @@
 # Section 5.1: Learning Algorithms
 
-> **Source:** *Deep Learning* — Goodfellow, Bengio & Courville, Chapter 5.1  
-> **Prerequisites:** [Chapter 04](../chapter-04-numerical-computation/README.md); [Course 1, Chapter 01](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/README.md)  
+> **Source:** *Deep Learning* — Goodfellow, Bengio & Courville, Chapter 5.1
+> **Prerequisites:** [Chapter 04](../chapter-04-numerical-computation/README.md); [Course 1, Chapter 01](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/README.md)
 > **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md) | **Math conventions:** [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md)
 
 ---
@@ -71,8 +71,8 @@ print(f"F1:        {f1_score(y_true, y_pred):.2f}")        # 0.0 — useless
 | **Stream** | Continuous unlabeled data | Web crawl for self-supervised |
 | **Environment interaction** | Rewards and states | Game-playing RL agent |
 
-**Supervised learning:** $E$ = labeled pairs $(\mathbf{x}^{(i)}, y^{(i)})$.  
-**Unsupervised learning:** $E$ = unlabeled $\mathbf{x}^{(i)}$ only.  
+**Supervised learning:** $E$ = labeled pairs $(\mathbf{x}^{(i)}, y^{(i)})$.
+**Unsupervised learning:** $E$ = unlabeled $\mathbf{x}^{(i)}$ only.
 **Reinforcement learning:** $E$ = sequences of $(s, a, r)$ tuples.
 
 ---

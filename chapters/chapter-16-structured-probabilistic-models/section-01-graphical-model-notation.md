@@ -50,7 +50,7 @@ p(\{x_i\}_{i=1}^N, \theta) = p(\theta) \prod_{i=1}^N p(x_i \mid \theta)
 $$
 > **Readable form:** Global parameter θ generates each observation xᵢ independently - standard i.i.d. model plate.
 
-Plates compactly describe **exchangeable** data and hierarchical models - essential for reading ML papers and VAE notation in [Course 4, Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md).
+Plates compactly describe **exchangeable** data and hierarchical models - essential for reading ML papers and VAE notation in [Course 4, Chapter 03 - VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md).
 
 ---
 
@@ -170,12 +170,12 @@ $$
 
 Graphical models underpin generative deep learning:
 
-- **VAE plate diagrams** - latents zᵢ, data xᵢ, global θ ([Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md))
-- **GAN implicit models** - no explicit joint factorization but generator defines pushforward ([Chapter 04 - GANs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md))
-- **EBM factorization** - energy sums local terms ([Chapter 07 - Energy-Based Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md))
-- **Diffusion** - Markov chain over timesteps ([Chapter 08 - Diffusion Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md))
+- **VAE plate diagrams** - latents zᵢ, data xᵢ, global θ ([Chapter 03 - VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md))
+- **GAN implicit models** - no explicit joint factorization but generator defines pushforward ([Chapter 04 - GANs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md))
+- **EBM factorization** - energy sums local terms ([Chapter 07 - Energy-Based Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-07-energy-based-models/README.md))
+- **Diffusion** - Markov chain over timesteps ([Chapter 08 - Diffusion Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md))
 
-Multimodal models ([Chapter 13 - Multimodal](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) use graphical structure for image-text dependencies.
+Multimodal models ([Chapter 13 - Multimodal](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) use graphical structure for image-text dependencies.
 
 ---
 
@@ -213,7 +213,7 @@ Multimodal models ([Chapter 13 - Multimodal](https://github.com/Collaborative-ai
 
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 16.1. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Koller, D., & Friedman, N. (2009). *Probabilistic Graphical Models*.
-- Course 4 - [Variational Autoencoders](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)
+- Course 4 - [Variational Autoencoders](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)
 
 ---
 

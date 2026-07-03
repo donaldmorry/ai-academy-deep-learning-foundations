@@ -162,11 +162,11 @@ Match depth to data complexity and label count ([Chapter 11](../chapter-11-pract
 
 Deep hierarchical representations power generative models:
 
-- **Progressive GANs** ([Chapter 04 - GANs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - grow depth progressively for coarse-to-fine generation
-- **U-Net diffusion** ([Chapter 08 - Diffusion](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - encoder-decoder hierarchy across noise levels
-- **Multimodal transformers** ([Chapter 13](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) - deep fusion of vision and language tokens
+- **Progressive GANs** ([Chapter 04 - GANs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-04-generative-adversarial-networks/README.md)) - grow depth progressively for coarse-to-fine generation
+- **U-Net diffusion** ([Chapter 08 - Diffusion](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)) - encoder-decoder hierarchy across noise levels
+- **Multimodal transformers** ([Chapter 13](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-13-multimodal-models/README.md)) - deep fusion of vision and language tokens
 
-VAE hierarchical variants stack latents across depths ([Chapter 03 - VAEs](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)).
+VAE hierarchical variants stack latents across depths ([Chapter 03 - VAEs](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-03-variational-autoencoders/README.md)).
 
 ---
 
@@ -216,7 +216,7 @@ VAE hierarchical variants stack latents across depths ([Chapter 03 - VAEs](https
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 15.3. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Delalleau, O., & Bengio, Y. (2011). Shallow vs deep sum-product networks.
 - He, K., et al. (2016). Deep residual learning for image recognition.
-- Course 4 - [Diffusion Models](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)
+- Course 4 - [Diffusion Models](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/chapters/chapter-08-diffusion-models/README.md)
 
 ---
 

@@ -1,8 +1,8 @@
 # Section 1.1: What Is Deep Learning?
 
-> **Source:** *Deep Learning* - Goodfellow, Bengio & Courville, Chapter 1.1  
-> **Prerequisites:** [Course 1, Section 1.2](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/section-02-machine-learning-vs-ai-vs-deep-learning.md); [Course 1, Chapter 08](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-08-deep-learning/README.md)  
-> **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md)    
+> **Source:** *Deep Learning* - Goodfellow, Bengio & Courville, Chapter 1.1
+> **Prerequisites:** [Course 1, Section 1.2](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/section-02-machine-learning-vs-ai-vs-deep-learning.md); [Course 1, Chapter 08](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-08-deep-learning/README.md)
+> **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md)
 > **Math conventions:** [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md)
 
 ---
@@ -32,7 +32,7 @@ Every [machine learning](../../GLOSSARY.md#machine-learning) system consumes som
 
 Classical pipelines split the work: humans engineer features, algorithms learn a shallow mapping. Deep learning merges both steps into **end-to-end learning** - raw inputs enter one side, task outputs exit the other, and intermediate features are learned jointly with the final task.
 
-This is [representation learning](../../GLOSSARY.md#representation-learning): automatically discovering useful features rather than hand-crafting them. If you've done PCA in [Course 1, Chapter 06](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md), you've seen a *linear* version. Deep networks learn **nonlinear**, **hierarchical** representations.
+This is [representation learning](../../GLOSSARY.md#representation-learning): automatically discovering useful features rather than hand-crafting them. If you've done PCA in [Course 1, Chapter 06](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-06-principal-component-analysis/README.md), you've seen a *linear* version. Deep networks learn **nonlinear**, **hierarchical** representations.
 
 ---
 
@@ -79,7 +79,7 @@ Goodfellow et al. emphasize three defining themes:
 2. **Depth** - many layers of learned transformations.
 3. **Scalability** - performance tends to improve with more data, bigger models, and more compute (see [Section 1.4](./section-04-increasing-dataset-and-model-scale.md)).
 
-Deep learning is **not** magic. It is still [supervised learning](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/section-03-supervised-vs-unsupervised-learning.md), [unsupervised learning](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/section-03-supervised-vs-unsupervised-learning.md), or reinforcement learning - just with a particular family of models and training procedures.
+Deep learning is **not** magic. It is still [supervised learning](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/section-03-supervised-vs-unsupervised-learning.md), [unsupervised learning](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/section-03-supervised-vs-unsupervised-learning.md), or reinforcement learning - just with a particular family of models and training procedures.
 
 ---
 
@@ -126,13 +126,13 @@ The matrix `h` **is** the learned representation: four new features per example,
 
 ## Deep Learning in the AI Landscape
 
-From [Course 2's rational-agent view](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-02-intelligent-agents/README.md), deep learning is one tool in the agent's toolbox - excellent for perception and pattern recognition, often paired with search, logic, or planning.
+From [Course 2's rational-agent view](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-02-intelligent-agents/README.md), deep learning is one tool in the agent's toolbox - excellent for perception and pattern recognition, often paired with search, logic, or planning.
 
 | Approach | Strength | Example
 |----------|----------|---------|
-| Classical ML | Tabular data, interpretability | [Random forests](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-02-regression-models/section-04-ensemble-methods-random-forests-and-gradient-boosting.md) |
+| Classical ML | Tabular data, interpretability | [Random forests](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-02-regression-models/section-04-ensemble-methods-random-forests-and-gradient-boosting.md) |
 | Deep learning | Images, speech, text, scale | ResNet, Whisper, GPT |
-| Symbolic AI | Exact reasoning, constraints | [Course 2, Ch. 7-9](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-07-logical-agents/README.md) |
+| Symbolic AI | Exact reasoning, constraints | [Course 2, Ch. 7-9](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-07-logical-agents/README.md) |
 
 **When to reach for deep learning:**
 
@@ -142,7 +142,7 @@ From [Course 2's rational-agent view](https://github.com/Collaborative-ai/ai-aca
 
 **When to pause:**
 
-- Small tabular sets with strong baselines - start with [Course 1, Chapters 02-05](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-02-regression-models/README.md).
+- Small tabular sets with strong baselines - start with [Course 1, Chapters 02-05](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-02-regression-models/README.md).
 - Hard interpretability requirements without approximation tools.
 - Strict latency or memory budgets on edge devices.
 
@@ -159,7 +159,7 @@ Goodfellow et al. argue that deep learning succeeded where earlier [neural netwo
 1. Deep learning = [representation learning](../../GLOSSARY.md#representation-learning) with **deep** (multi-layer) composition.
 2. End-to-end learning replaces hand-crafted feature pipelines for many perceptual tasks.
 3. Depth enables hierarchical abstractions - edges → parts → objects → decisions.
-4. It is a subset of ML, not a replacement for all of [AI](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-01-introduction/README.md).
+4. It is a subset of ML, not a replacement for all of [AI](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-01-introduction/README.md).
 5. Practical success depends on data, model size, compute, and sound methodology ([Chapter 11](../chapter-11-practical-methodology/README.md)).
 
 ---
@@ -177,7 +177,7 @@ Goodfellow et al. argue that deep learning succeeded where earlier [neural netwo
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 1. MIT Press. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Bengio, Y., Courville, A., & Vincent, P. (2013). Representation Learning: A Review and New Perspectives. [https://arxiv.org/abs/1206.5538](https://arxiv.org/abs/1206.5538)
 - LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. *Nature*, 521(7553), 436-444. [https://www.nature.com/articles/nature14539](https://www.nature.com/articles/nature14539)
-- Course 1 - [ML vs AI vs Deep Learning](https://github.com/Collaborative-ai/ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/section-02-machine-learning-vs-ai-vs-deep-learning.md)
+- Course 1 - [ML vs AI vs Deep Learning](https://github.com/donaldmorry/01-ai-academy-applied-ml-engineering/blob/main/chapters/chapter-01-machine-learning/section-02-machine-learning-vs-ai-vs-deep-learning.md)
 
 ---
 

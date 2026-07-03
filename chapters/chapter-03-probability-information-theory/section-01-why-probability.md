@@ -1,7 +1,7 @@
 # Section 3.1: Why Probability?
 
-> **Source:** *Deep Learning* — Goodfellow, Bengio & Courville, Chapter 3.1  
-> **Prerequisites:** [Chapter 02 — Linear Algebra](../chapter-02-linear-algebra/README.md); [Course 2, Chapter 12](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-12-quantifying-uncertainty/README.md)  
+> **Source:** *Deep Learning* — Goodfellow, Bengio & Courville, Chapter 3.1
+> **Prerequisites:** [Chapter 02 — Linear Algebra](../chapter-02-linear-algebra/README.md); [Course 2, Chapter 12](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-12-quantifying-uncertainty/README.md)
 > **Vocabulary:** [GLOSSARY.md](../../GLOSSARY.md) | **Math conventions:** [MATH_CONVENTIONS.md](../../MATH_CONVENTIONS.md)
 
 ---
@@ -225,7 +225,7 @@ print(f"Switch: win rate ≈ {simulate_monty_hall(switch=True):.3f}")   # ~0.67
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*, Chapter 3.1. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/)
 - Pearl, J. (1988). *Probabilistic Reasoning in Intelligent Systems*. Morgan Kaufmann.
 - Ramsey, F. P. (1926). Truth and probability. In *The Foundations of Mathematics and Other Logical Essays*.
-- Course 2 — [Chapter 12: Quantifying Uncertainty](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-12-quantifying-uncertainty/README.md)
+- Course 2 — [Chapter 12: Quantifying Uncertainty](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-12-quantifying-uncertainty/README.md)
 
 ---
 

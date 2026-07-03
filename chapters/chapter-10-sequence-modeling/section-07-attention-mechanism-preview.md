@@ -181,7 +181,7 @@ Alignment emerges from training — no hand-built phrase table. Visualization of
 
 ## Bridge to Transformers
 
-Attention in [RNN](../../GLOSSARY.md#recurrent-neural-network-rnn) decoders is **sequential** — one output at a time, $O(n_y \cdot n_x)$. [Transformers](../../GLOSSARY.md#transformer) ([Course 2, Chapter 24](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-24-deep-learning-nlp/README.md)) apply **self-attention** in parallel over all positions — attention becomes the primary mechanism, recurrence removed.
+Attention in [RNN](../../GLOSSARY.md#recurrent-neural-network-rnn) decoders is **sequential** — one output at a time, $O(n_y \cdot n_x)$. [Transformers](../../GLOSSARY.md#transformer) ([Course 2, Chapter 24](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-24-deep-learning-nlp/README.md)) apply **self-attention** in parallel over all positions — attention becomes the primary mechanism, recurrence removed.
 
 | Aspect | RNN + Attention | Transformer |
 |--------|-----------------|-------------|
@@ -210,8 +210,8 @@ This section previews the idea; full treatment in Course 2.
 |-------|------|
 | Encoder-decoder bottleneck | [Section 10.6](./section-06-encoder-decoder-sequence-models.md) |
 | Explicit memory / LSTM cells | [Section 10.3](./section-03-lstm-architecture.md) |
-| Transformers | [Course 2, Chapter 24](https://github.com/Collaborative-ai/ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-24-deep-learning-nlp/README.md) |
-| Image captioning attention | Xu et al. (2015); [Course 4](https://github.com/Collaborative-ai/ai-academy-generative-deep-learning-systems/blob/main/README.md) |
+| Transformers | [Course 2, Chapter 24](https://github.com/donaldmorry/02-ai-academy-artificial-intelligence-modern-approach/blob/main/chapters/chapter-24-deep-learning-nlp/README.md) |
+| Image captioning attention | Xu et al. (2015); [Course 4](https://github.com/donaldmorry/04-ai-academy-generative-deep-learning-systems/blob/main/README.md) |
 | Lab 10 seq2seq + attention | [Lab 10](./section-lab-10-sequence-modeling-recurrent-and-recursive-nets.md) |
 
 ---
